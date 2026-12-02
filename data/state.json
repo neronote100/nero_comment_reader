@@ -1,8 +1,328 @@
 {
   "version": 1,
   "owner": "nero_notelover",
-  "updatedAt": "2026-12-01T09:31:40.824Z",
+  "updatedAt": "2026-12-02T16:21:43.764Z",
   "articles": {
+    "nc31b108151a4": {
+      "key": "nc31b108151a4",
+      "title": "🌙 100日経って、はじめての自己紹介。",
+      "commentCount": 14,
+      "publishedAt": "2026-12-02T21:00:00+09:00",
+      "url": "https://note.com/nero_notelover/n/nc31b108151a4",
+      "unresolved": [
+        {
+          "key": "nc97506584e9d6",
+          "parentKey": "",
+          "authorUrlname": "ai_08creator",
+          "authorName": "茉白トキ@十人十色ガールズ",
+          "avatar": "https://assets.st-note.com/production/uploads/images/321914043/profile_9adc930c3a85f70d6d4ebec2263de81c.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こんばんは🌙\n王子が王子たる所以を感じました☺️\nディスコでの奔放な王子も、プリンセスの事を語る王子も、noteで遊んだり真面目に記事を語る王子もみんな素敵です✨\n100日後でも、365日後でも、いつでもまたよろしくお願いします🤭",
+          "publishedAt": "2026-12-02T21:08:41.387+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "nc97506584e9d6",
+          "rootAuthorUrlname": "ai_08creator",
+          "rootBody": "こんばんは🌙\n王子が王子たる所以を感じました☺️\nディスコでの奔放な王子も、プリンセスの事を語る王子も、noteで遊んだり真面目に記事を語る王子もみんな素敵です✨\n100日後でも、365日後でも、いつでもまたよろしくお願いします🤭",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "こんばんは🌙\n王子が王子たる所以を感じました☺️\nディスコでの奔放な王子も、プリンセスの事を語る王子も、noteで遊んだり真面目に記事を語る王子もみんな素敵です✨\n100日後でも、365日後でも、いつでもまたよろしくお願いします🤭"
+          ]
+        },
+        {
+          "key": "nc92acd4fa9358",
+          "parentKey": "",
+          "authorUrlname": "hip_badger4262",
+          "authorName": "ウタ｜楽しみながらnoteを続けよう✨",
+          "avatar": "https://assets.st-note.com/production/uploads/images/342983702/profile_6d7209b9a6ac97f41c9841192c5efbdb.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ズッ友だよ✨",
+          "publishedAt": "2026-12-02T21:15:30.337+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "nc92acd4fa9358",
+          "rootAuthorUrlname": "hip_badger4262",
+          "rootBody": "ズッ友だよ✨",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "ズッ友だよ✨"
+          ]
+        },
+        {
+          "key": "nccfb7200f099f",
+          "parentKey": "",
+          "authorUrlname": "hasyamo",
+          "authorName": "はしゃも｜感情構造エンジニア",
+          "avatar": "https://assets.st-note.com/production/uploads/images/330772140/profile_71d51a9d5abf12f6ec8c692ca5506666.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "新しいことを考えるのが好き\n→同じ！\n\n思いついたことを形にするのが好き\n→同じ！\n\n勉強するのも好き\n→モノによる🤣\n\n人と遊ぶのが大好き\n→ちょっと苦手😅\n\nちなみに、国語は苦手\n→同じ！ついでに社会も😂",
+          "publishedAt": "2026-12-02T21:19:15.881+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "nccfb7200f099f",
+          "rootAuthorUrlname": "hasyamo",
+          "rootBody": "新しいことを考えるのが好き\n→同じ！\n\n思いついたことを形にするのが好き\n→同じ！\n\n勉強するのも好き\n→モノによる🤣\n\n人と遊ぶのが大好き\n→ちょっと苦手😅\n\nちなみに、国語は苦手\n→同じ！ついでに社会も😂",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "新しいことを考えるのが好き\n→同じ！\n\n思いついたことを形にするのが好き\n→同じ！\n\n勉強するのも好き\n→モノによる🤣\n\n人と遊ぶのが大好き\n→ちょっと苦手😅\n\nちなみに、国語は苦手\n→同じ！ついでに社会も😂"
+          ]
+        },
+        {
+          "key": "nccc46b837d0f3",
+          "parentKey": "",
+          "authorUrlname": "hono9556",
+          "authorName": "Hono｜実験室のマラカスネキ🪇｜3500人までフォロバ",
+          "avatar": "https://assets.st-note.com/production/uploads/images/340311900/profile_7c454df9bd4a1d230afaf96b5445b225.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "王子！100日おめでとうございます！\n始めたての頃は「爆散しない？」と心配されてたのが懐かしいです💣\n一緒にnote100日記念迎えられて嬉しいです！！🪇\n\nアカウントが大きくなっても、始めてから何日経っても楽しめるのが理想ですよね🤭\nこれからも先、ずっとよろしくお願いします🥳🪇",
+          "publishedAt": "2026-12-02T21:23:59.859+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "nccc46b837d0f3",
+          "rootAuthorUrlname": "hono9556",
+          "rootBody": "王子！100日おめでとうございます！\n始めたての頃は「爆散しない？」と心配されてたのが懐かしいです💣\n一緒にnote100日記念迎えられて嬉しいです！！🪇\n\nアカウントが大きくなっても、始めてから何日経っても楽しめるのが理想ですよね🤭\nこれからも先、ずっとよろしくお願いします🥳🪇",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "王子！100日おめでとうございます！\n始めたての頃は「爆散しない？」と心配されてたのが懐かしいです💣\n一緒にnote100日記念迎えられて嬉しいです！！🪇\n\nアカウントが大きくなっても、始めてから何日経っても楽しめるのが理想ですよね🤭\nこれからも先、ずっとよろしくお願いします🥳🪇"
+          ]
+        },
+        {
+          "key": "nc483e36de4571",
+          "parentKey": "",
+          "authorUrlname": "mm_903",
+          "authorName": "玉響｜旅人",
+          "avatar": "https://assets.st-note.com/production/uploads/images/341598417/profile_b2cbd547a0186bdb59fc18bfbe4b33fb.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ネロ王子ーー！\n\nnote開始100日おめでとうございます🥳\n\n王子な王子も、日常な王子も、どれも余すことなく王子です🌙\nプリンセス回は王子のプリンセス溺愛具合が好きすぎてファンです🤣\n\n最後の冬コート最高なんだ㌔～🥹💖🤟",
+          "publishedAt": "2026-12-02T21:25:04.803+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "nc483e36de4571",
+          "rootAuthorUrlname": "mm_903",
+          "rootBody": "ネロ王子ーー！\n\nnote開始100日おめでとうございます🥳\n\n王子な王子も、日常な王子も、どれも余すことなく王子です🌙\nプリンセス回は王子のプリンセス溺愛具合が好きすぎてファンです🤣\n\n最後の冬コート最高なんだ㌔～🥹💖🤟",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "ネロ王子ーー！\n\nnote開始100日おめでとうございます🥳\n\n王子な王子も、日常な王子も、どれも余すことなく王子です🌙\nプリンセス回は王子のプリンセス溺愛具合が好きすぎてファンです🤣\n\n最後の冬コート最高なんだ㌔～🥹💖🤟"
+          ]
+        },
+        {
+          "key": "nc5ea71227d288",
+          "parentKey": "",
+          "authorUrlname": "futurelnve5r",
+          "authorName": "Labo.（17）",
+          "avatar": "https://assets.st-note.com/production/uploads/images/337165201/profile_8f39bb291069e418971e986f02f93d99.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "100日おめでとうございます㊗️\nわたしの方が始めたの早いのに完全に抜かれた💦\nこのまま王子道、極めて頑張ってください！",
+          "publishedAt": "2026-12-02T21:25:59.216+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "nc5ea71227d288",
+          "rootAuthorUrlname": "futurelnve5r",
+          "rootBody": "100日おめでとうございます㊗️\nわたしの方が始めたの早いのに完全に抜かれた💦\nこのまま王子道、極めて頑張ってください！",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "100日おめでとうございます㊗️\nわたしの方が始めたの早いのに完全に抜かれた💦\nこのまま王子道、極めて頑張ってください！"
+          ]
+        },
+        {
+          "key": "ncd9bb4a2cab9d",
+          "parentKey": "",
+          "authorUrlname": "fine_magpie4361",
+          "authorName": "ひか｜笑って、悩んで、ときどき迷子",
+          "avatar": "https://assets.st-note.com/production/uploads/images/335092935/profile_fe69f288a1d8afebb186fccb056c0f0a.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こんばんは😊素敵な自己紹介でした✨\n１００日なのがとても驚きでした😳😳\nそして誤爆笑いました🤭✨",
+          "publishedAt": "2026-12-02T21:27:09.067+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "ncd9bb4a2cab9d",
+          "rootAuthorUrlname": "fine_magpie4361",
+          "rootBody": "こんばんは😊素敵な自己紹介でした✨\n１００日なのがとても驚きでした😳😳\nそして誤爆笑いました🤭✨",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "こんばんは😊素敵な自己紹介でした✨\n１００日なのがとても驚きでした😳😳\nそして誤爆笑いました🤭✨"
+          ]
+        },
+        {
+          "key": "nc02d38320b9b6",
+          "parentKey": "",
+          "authorUrlname": "fcs_homecenter",
+          "authorName": "伊藤ポップakaFCS",
+          "avatar": "https://assets.st-note.com/production/uploads/images/324046519/profile_18daefb17f9171a266853f77f49d3c62.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "王子は私にとってずっと王子です！\n\nつまり王子って事です！\n\n進次郎‼️‼️\n\nこれからも宜しくお願いします‼️\nみんなで楽しみましょう‼️",
+          "publishedAt": "2026-12-02T21:40:54.343+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "nc02d38320b9b6",
+          "rootAuthorUrlname": "fcs_homecenter",
+          "rootBody": "王子は私にとってずっと王子です！\n\nつまり王子って事です！\n\n進次郎‼️‼️\n\nこれからも宜しくお願いします‼️\nみんなで楽しみましょう‼️",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "王子は私にとってずっと王子です！\n\nつまり王子って事です！\n\n進次郎‼️‼️\n\nこれからも宜しくお願いします‼️\nみんなで楽しみましょう‼️"
+          ]
+        },
+        {
+          "key": "nc0369ab2ec1c5",
+          "parentKey": "",
+          "authorUrlname": "good_ixia6698",
+          "authorName": "堂安咲和🪞 恋の本音を、物語と言葉に。",
+          "avatar": "https://assets.st-note.com/production/uploads/images/326366169/profile_95dd07f35fd88d986a3109291b7097e8.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "こんばんは✨\n\nnoteで『王子』と言えば『ネロ王子🌙』❣️ もうすっかり定着しましたね✨\n\n王子の柔軟な発想や対応力、本当に尊敬しています😊\nこれからもよろしくお願いします✨",
+          "publishedAt": "2026-12-02T21:49:25.081+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "nc0369ab2ec1c5",
+          "rootAuthorUrlname": "good_ixia6698",
+          "rootBody": "こんばんは✨\n\nnoteで『王子』と言えば『ネロ王子🌙』❣️ もうすっかり定着しましたね✨\n\n王子の柔軟な発想や対応力、本当に尊敬しています😊\nこれからもよろしくお願いします✨",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "こんばんは✨\n\nnoteで『王子』と言えば『ネロ王子🌙』❣️ もうすっかり定着しましたね✨\n\n王子の柔軟な発想や対応力、本当に尊敬しています😊\nこれからもよろしくお願いします✨"
+          ]
+        },
+        {
+          "key": "nc230364f1b9f6",
+          "parentKey": "",
+          "authorUrlname": "77_noa",
+          "authorName": "NOA  | AI遊び倒してる人🌟相互フォロー始めました♪",
+          "avatar": "https://assets.st-note.com/production/uploads/images/328445200/profile_c17e8b6612ce2a67138b70f5c0338049.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ネロさん︎🌟\n\n100日おめでとうございます🎉\n私も昨日AIに自己分析して貰いましたけど、こういうシンプルな自己分析も良いですね 🤭✨\n\nネロさんは王子👑だけど時々見える王子でない部分にこそ私は魅力を感じます✨\n\nこうして100日前を懐かしんでる今でさえ、いつかあの頃は〜って思う時がくるのかな？って思うと感慨深いですね 🤭\n\nその時にあの頃は良かった、じゃなくあの時より良いって思えるようにこれからも楽しみ続けてください 🌟",
+          "publishedAt": "2026-12-02T22:43:26.998+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "nc230364f1b9f6",
+          "rootAuthorUrlname": "77_noa",
+          "rootBody": "ネロさん︎🌟\n\n100日おめでとうございます🎉\n私も昨日AIに自己分析して貰いましたけど、こういうシンプルな自己分析も良いですね 🤭✨\n\nネロさんは王子👑だけど時々見える王子でない部分にこそ私は魅力を感じます✨\n\nこうして100日前を懐かしんでる今でさえ、いつかあの頃は〜って思う時がくるのかな？って思うと感慨深いですね 🤭\n\nその時にあの頃は良かった、じゃなくあの時より良いって思えるようにこれからも楽しみ続けてください 🌟",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "ネロさん︎🌟\n\n100日おめでとうございます🎉\n私も昨日AIに自己分析して貰いましたけど、こういうシンプルな自己分析も良いですね 🤭✨\n\nネロさんは王子👑だけど時々見える王子でない部分にこそ私は魅力を感じます✨\n\nこうして100日前を懐かしんでる今でさえ、いつかあの頃は〜って思う時がくるのかな？って思うと感慨深いですね 🤭\n\nその時にあの頃は良かった、じゃなくあの時より良いって思えるようにこれからも楽しみ続けてください 🌟"
+          ]
+        },
+        {
+          "key": "nc4ebaf9e64197",
+          "parentKey": "",
+          "authorUrlname": "oshikatsu_seaart",
+          "authorName": "OSHIKATSU | じゃじゃ馬SeaArt.AIイラストで初企画🎨✨",
+          "avatar": "https://assets.st-note.com/production/uploads/images/336601258/profile_23e1e939febe0b06b9f817a271d0f530.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "王子様🌙\nさっきお姉さまから\n教えてもらいました♡\n100日目おめでとうございます🎉\nわたしにも、おめでとう🤭\n今日、リアル推しの6周年の\nデビュー記念日だったんです💜\nアニバーサリーに囲まれてます🎂✨",
+          "publishedAt": "2026-12-02T23:01:19.376+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "nc4ebaf9e64197",
+          "rootAuthorUrlname": "oshikatsu_seaart",
+          "rootBody": "王子様🌙\nさっきお姉さまから\n教えてもらいました♡\n100日目おめでとうございます🎉\nわたしにも、おめでとう🤭\n今日、リアル推しの6周年の\nデビュー記念日だったんです💜\nアニバーサリーに囲まれてます🎂✨",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "王子様🌙\nさっきお姉さまから\n教えてもらいました♡\n100日目おめでとうございます🎉\nわたしにも、おめでとう🤭\n今日、リアル推しの6周年の\nデビュー記念日だったんです💜\nアニバーサリーに囲まれてます🎂✨"
+          ]
+        },
+        {
+          "key": "nc4e66eee37b12",
+          "parentKey": "",
+          "authorUrlname": "mild_sheep8979",
+          "authorName": "アメリ🐈️",
+          "avatar": "https://assets.st-note.com/production/uploads/images/245678157/profile_8fdb5f0ad5e789a891c5fbe2017ef96d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "王子ー！😆💕\n100日目、おめでとうございます🤗✨️\nジョニーの登場に、毎回笑ってしまう🤣🦍\nどんどん人気者になっている王子だけど　面白いとこは変わってなくて安心します😁✨️\nラストの王子、めっちゃ美青年でイケメンー😍💕\n初期の頃の、コメント制限くらってた王子の必死さと\n正反対で面白いですね🤣✨️\nこれからも、面白い王子でいて下さい😆💕\nずっと仲良くして下さいねー🥰💕",
+          "publishedAt": "2026-12-03T00:11:45.326+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "nc4e66eee37b12",
+          "rootAuthorUrlname": "mild_sheep8979",
+          "rootBody": "王子ー！😆💕\n100日目、おめでとうございます🤗✨️\nジョニーの登場に、毎回笑ってしまう🤣🦍\nどんどん人気者になっている王子だけど　面白いとこは変わってなくて安心します😁✨️\nラストの王子、めっちゃ美青年でイケメンー😍💕\n初期の頃の、コメント制限くらってた王子の必死さと\n正反対で面白いですね🤣✨️\nこれからも、面白い王子でいて下さい😆💕\nずっと仲良くして下さいねー🥰💕",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "王子ー！😆💕\n100日目、おめでとうございます🤗✨️\nジョニーの登場に、毎回笑ってしまう🤣🦍\nどんどん人気者になっている王子だけど　面白いとこは変わってなくて安心します😁✨️\nラストの王子、めっちゃ美青年でイケメンー😍💕\n初期の頃の、コメント制限くらってた王子の必死さと\n正反対で面白いですね🤣✨️\nこれからも、面白い王子でいて下さい😆💕\nずっと仲良くして下さいねー🥰💕"
+          ]
+        },
+        {
+          "key": "nc06b4c30ff4a2",
+          "parentKey": "",
+          "authorUrlname": "okamoto_takuo",
+          "authorName": "弁護士　岡本卓大｜アレテーを求めて～今日もトコトコ（　・ω・）",
+          "avatar": "https://assets.st-note.com/production/uploads/images/316972515/profile_bf2df9f590afa9e3265b4ed1050a2e94.jpg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ネロ王子、まだ１００日目でしたか。\nなんだが、ずっといてくれたような気がしてますね。\n初日に自己紹介を書いてあった気もしますが、１００日目の自己紹介、ありがとうございます( 　・ω・)",
+          "publishedAt": "2026-12-03T00:11:58.612+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "nc06b4c30ff4a2",
+          "rootAuthorUrlname": "okamoto_takuo",
+          "rootBody": "ネロ王子、まだ１００日目でしたか。\nなんだが、ずっといてくれたような気がしてますね。\n初日に自己紹介を書いてあった気もしますが、１００日目の自己紹介、ありがとうございます( 　・ω・)",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "ネロ王子、まだ１００日目でしたか。\nなんだが、ずっといてくれたような気がしてますね。\n初日に自己紹介を書いてあった気もしますが、１００日目の自己紹介、ありがとうございます( 　・ω・)"
+          ]
+        },
+        {
+          "key": "nc1facb0a805b2",
+          "parentKey": "",
+          "authorUrlname": "mulcombox",
+          "authorName": "マツリカ｜【変態怪異】",
+          "avatar": "https://assets.st-note.com/production/uploads/images/315329620/profile_724ea7df9f52770e8bdf57104aa64b94.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "主いぃ！！！🙌✨\n私にとっては主になりましたが、主は主で、王子であります🥰（？）\n\n100日！！！おめでとうございます🎉✨🎂\n100日の写真撮らなきゃ主！！！\n\nいつなんどきでも変に飾らないそのままの主でいてください💕\n\n楽しみはこれからもたくさんですので、楽しんでいきましょう😍\nこれからもよろしくお願いします🤩✨",
+          "publishedAt": "2026-12-03T00:23:17.650+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "nc1facb0a805b2",
+          "rootAuthorUrlname": "mulcombox",
+          "rootBody": "主いぃ！！！🙌✨\n私にとっては主になりましたが、主は主で、王子であります🥰（？）\n\n100日！！！おめでとうございます🎉✨🎂\n100日の写真撮らなきゃ主！！！\n\nいつなんどきでも変に飾らないそのままの主でいてください💕\n\n楽しみはこれからもたくさんですので、楽しんでいきましょう😍\nこれからもよろしくお願いします🤩✨",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "主いぃ！！！🙌✨\n私にとっては主になりましたが、主は主で、王子であります🥰（？）\n\n100日！！！おめでとうございます🎉✨🎂\n100日の写真撮らなきゃ主！！！\n\nいつなんどきでも変に飾らないそのままの主でいてください💕\n\n楽しみはこれからもたくさんですので、楽しんでいきましょう😍\nこれからもよろしくお願いします🤩✨"
+          ]
+        }
+      ],
+      "checkedAt": 1796228380669
+    },
+    "necf4c6231c07": {
+      "key": "necf4c6231c07",
+      "title": "🌙 クリスマス、思いっきり楽しもう！！｜ハートフルツリー開幕🎄",
+      "commentCount": 28,
+      "publishedAt": "2026-12-01T21:00:00+09:00",
+      "url": "https://note.com/nero_notelover/n/necf4c6231c07",
+      "unresolved": [
+        {
+          "key": "nc822ea4f96e23",
+          "parentKey": "",
+          "authorUrlname": "good_ixia6698",
+          "authorName": "堂安咲和🪞 恋の本音を、物語と言葉に。",
+          "avatar": "https://assets.st-note.com/production/uploads/images/326366169/profile_95dd07f35fd88d986a3109291b7097e8.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ゴリラブ💕🎼✨",
+          "publishedAt": "2026-12-02T09:37:54.261+09:00",
+          "isRoot": false,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "nc79ea055f0624",
+          "rootAuthorUrlname": "good_ixia6698",
+          "rootBody": "王子✨\n\n紹介記事たくさん盛り込んでくださってありがとうございます🤗\n\nジョニーもいてるやん🤭\n\nウホウホ🤭笑いながら書いてそう🤣",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "ゴリラブ💕🎼✨"
+          ]
+        }
+      ],
+      "checkedAt": 1796228385787
+    },
     "n5b3d3b017a43": {
       "key": "n5b3d3b017a43",
       "title": "🌙あかりさん誕生日おめでとう！！｜これが王子のアンサーだ！【最終回】",
@@ -75,7 +395,7 @@
           "parentKey": "",
           "authorUrlname": "happystacy_tony",
           "authorName": "はるみかん&ともベリー",
-          "avatar": "https://assets.st-note.com/production/uploads/images/318122697/profile_2ad5d342e7ef780d93987f5f095aa096.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "avatar": "https://assets.st-note.com/production/uploads/images/343372768/profile_161133a29431267b0f46dfafaaec2612.png?fit=bounds&format=jpeg&quality=85&width=330",
           "body": "こんばんは！\n\nじゃがりこのサラダ味って野菜になるのか？\n\n考えたら、私のアンサーはこれでした。\n\n「お菓子食べるな、野菜食べろの時に役立つお菓子ꉂ🤣𐤔」\n\n他にも「サッポロポテト つぶつぶベジタブル」とか…\n\n野菜味のお菓子、サイキョー！（？）\n\nどう対応するかは私の腕の見せ所なので！\n\n褒めてくれてありがとうございます✨\n\nおやすみなさい。いい夢を。\n\n（追記）ハートフルツリー、絶対参加しますよ！",
           "publishedAt": "2026-11-30T21:30:52.683+09:00",
           "isRoot": true,
@@ -114,7 +434,7 @@
           "key": "ncbf9def676c71",
           "parentKey": "",
           "authorUrlname": "77_noa",
-          "authorName": "NOA  | AI遊び倒してる人",
+          "authorName": "NOA  | AI遊び倒してる人🌟相互フォロー始めました♪",
           "avatar": "https://assets.st-note.com/production/uploads/images/328445200/profile_c17e8b6612ce2a67138b70f5c0338049.png?fit=bounds&format=jpeg&quality=85&width=330",
           "body": "ネロさん︎🌟\n\nアンサーありがとうございます✨\n「城下町を燃やせ」ってスゴいパワーワードが流行る城下町楽しそうですね❓ꉂ🤣𐤔",
           "publishedAt": "2026-11-30T21:36:16.255+09:00",
@@ -216,7 +536,7 @@
           "key": "nc37826c3f74a8",
           "parentKey": "",
           "authorUrlname": "kan_mina867",
-          "authorName": "Mina｜︎︎雲バル・ブラバル運営中☁️🖤",
+          "authorName": "Mina｜︎︎雲バル・ブラバル運営中☁️🖤｜1年分の感謝をこめて♡",
           "avatar": "https://assets.st-note.com/production/uploads/images/342250758/profile_802078251ab7a39098360cbdb7d32c67.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
           "body": "王子、おはようございます☀️\n\nアンサーありがとうございます。\n\n…って、ちょっとーーー‼️ꉂ🤣w‪𐤔\n断りにくそうって、\n断る前提じゃないかwww\nやめてくれよwww\n\n王子のギャル文字、ほぼ解読になってるwwwギリギリラインで読めましたꉂ🤣w‪𐤔",
           "publishedAt": "2026-12-01T06:28:16.283+09:00",
@@ -253,7 +573,7 @@
           ]
         }
       ],
-      "checkedAt": 1796117378888
+      "checkedAt": 1796228386718
     },
     "n2c8766a2444c": {
       "key": "n2c8766a2444c",
@@ -266,7 +586,7 @@
           "key": "nc3e86a51035f9",
           "parentKey": "",
           "authorUrlname": "almabrillante",
-          "authorName": "あまね〘ฅ՞•ﻌ•՞ฅฅ^•ﻌ•^ฅ〙",
+          "authorName": "あまね｜好奇心のままに",
           "avatar": "https://assets.st-note.com/production/uploads/images/343001874/profile_f011523f070ff50e1422048ee8365d2c.png?fit=bounds&format=jpeg&quality=85&width=330",
           "body": "ゴメンなさい、喜んじゃいました🤣\n\nプリンセス…朝からとんかつとは、胃が激強ですね？😂🐷",
           "publishedAt": "2026-11-30T23:06:25.291+09:00",
@@ -303,7 +623,7 @@
           ]
         }
       ],
-      "checkedAt": 1796117384405
+      "checkedAt": 1796228387892
     },
     "nc958326f02af": {
       "key": "nc958326f02af",
@@ -353,7 +673,7 @@
           ]
         }
       ],
-      "checkedAt": 1796117387343
+      "checkedAt": 1796228388373
     },
     "n49de957ab0eb": {
       "key": "n49de957ab0eb",
@@ -386,7 +706,7 @@
           "key": "ncfd6a41b3a653",
           "parentKey": "",
           "authorUrlname": "almabrillante",
-          "authorName": "あまね〘ฅ՞•ﻌ•՞ฅฅ^•ﻌ•^ฅ〙",
+          "authorName": "あまね｜好奇心のままに",
           "avatar": "https://assets.st-note.com/production/uploads/images/343001874/profile_f011523f070ff50e1422048ee8365d2c.png?fit=bounds&format=jpeg&quality=85&width=330",
           "body": "ナルシスト発言が嫌味にならない王子さま、素敵です🤣🌙💕\n\nじゃあ9回もデートできるんですね！（🦍が入ってます笑）",
           "publishedAt": "2026-11-28T23:09:16.866+09:00",
@@ -443,7 +763,7 @@
           ]
         }
       ],
-      "checkedAt": 1796117400112
+      "checkedAt": 1796228390585
     },
     "n75e933c80ef1": {
       "key": "n75e933c80ef1",
@@ -493,7 +813,7 @@
           ]
         }
       ],
-      "checkedAt": 1796117401112
+      "checkedAt": 1796228392019
     },
     "n36cd6f5a5428": {
       "key": "n36cd6f5a5428",
@@ -532,7 +852,7 @@
           ]
         }
       ],
-      "checkedAt": 1796117401688
+      "checkedAt": 1796228392616
     },
     "nb102e84f518c": {
       "key": "nb102e84f518c",
@@ -562,16 +882,16 @@
           ]
         }
       ],
-      "checkedAt": 1796117402250
+      "checkedAt": 1796228393126
     },
     "n39c1ee7cf1a4": {
       "key": "n39c1ee7cf1a4",
       "title": "王子ごっこP-1に新キャラ参戦🍌",
-      "commentCount": 35,
+      "commentCount": 37,
       "publishedAt": "2026-11-22T21:30:00+09:00",
       "url": "https://note.com/nero_notelover/n/n39c1ee7cf1a4",
       "unresolved": [],
-      "checkedAt": 1795661925463
+      "checkedAt": 1796228399552
     },
     "nb110801f9eac": {
       "key": "nb110801f9eac",
@@ -610,7 +930,7 @@
           ]
         }
       ],
-      "checkedAt": 1796117402783
+      "checkedAt": 1796228400068
     },
     "n51014fa77407": {
       "key": "n51014fa77407",
@@ -619,7 +939,7 @@
       "publishedAt": "2026-11-19T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n51014fa77407",
       "unresolved": [],
-      "checkedAt": 1795225154944
+      "checkedAt": 1796228407297
     },
     "n11f2834cc32f": {
       "key": "n11f2834cc32f",
@@ -660,11 +980,32 @@
     "n875184ff03f4": {
       "key": "n875184ff03f4",
       "title": "🌙 王子と姫の舞踏会。もちろん王子は…。",
-      "commentCount": 34,
+      "commentCount": 35,
       "publishedAt": "2026-11-15T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n875184ff03f4",
-      "unresolved": [],
-      "checkedAt": 1795578004114
+      "unresolved": [
+        {
+          "key": "nc3ad6e2109e46",
+          "parentKey": "",
+          "authorUrlname": "yuu_boy3_mom",
+          "authorName": "ゆう@you, too.",
+          "avatar": "https://assets.st-note.com/production/uploads/images/339013427/profile_986933e194a386940d1b7132756dcaae.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "王子おはよう♡\n無料チャッピーが全然使えない…次は24時間後とかなる…笑\n…クリスマスまでまだ時間はある…🎄はず…また考えるね❤️\nボスもカッコいい😎落ち着いてて惹かれる♡",
+          "publishedAt": "2026-12-02T09:45:28.426+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "nc3ad6e2109e46",
+          "rootAuthorUrlname": "yuu_boy3_mom",
+          "rootBody": "王子おはよう♡\n無料チャッピーが全然使えない…次は24時間後とかなる…笑\n…クリスマスまでまだ時間はある…🎄はず…また考えるね❤️\nボスもカッコいい😎落ち着いてて惹かれる♡",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "王子おはよう♡\n無料チャッピーが全然使えない…次は24時間後とかなる…笑\n…クリスマスまでまだ時間はある…🎄はず…また考えるね❤️\nボスもカッコいい😎落ち着いてて惹かれる♡"
+          ]
+        }
+      ],
+      "checkedAt": 1796228412695
     },
     "ne99bc9a9df81": {
       "key": "ne99bc9a9df81",
@@ -696,11 +1037,32 @@
     "n44dcd5fab9ee": {
       "key": "n44dcd5fab9ee",
       "title": "🌙 王子ごっこP-1大会、開幕！！いきなりコラボで遊んでる🤣",
-      "commentCount": 21,
+      "commentCount": 22,
       "publishedAt": "2026-11-11T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n44dcd5fab9ee",
-      "unresolved": [],
-      "checkedAt": 1795748575933
+      "unresolved": [
+        {
+          "key": "nceb555bbcc6e3",
+          "parentKey": "",
+          "authorUrlname": "yuu_boy3_mom",
+          "authorName": "ゆう@you, too.",
+          "avatar": "https://assets.st-note.com/production/uploads/images/339013427/profile_986933e194a386940d1b7132756dcaae.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "🎄大好きな王子へ❤️\nzooさんのプロンプトを使ってメッセージ作りました💌😘❤️",
+          "publishedAt": "2026-12-02T14:11:37.052+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "nceb555bbcc6e3",
+          "rootAuthorUrlname": "yuu_boy3_mom",
+          "rootBody": "🎄大好きな王子へ❤️\nzooさんのプロンプトを使ってメッセージ作りました💌😘❤️",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "🎄大好きな王子へ❤️\nzooさんのプロンプトを使ってメッセージ作りました💌😘❤️"
+          ]
+        }
+      ],
+      "checkedAt": 1796228416261
     },
     "ncb723bf4808c": {
       "key": "ncb723bf4808c",
@@ -709,7 +1071,7 @@
       "publishedAt": "2026-11-10T22:00:40+09:00",
       "url": "https://note.com/nero_notelover/n/ncb723bf4808c",
       "unresolved": [],
-      "checkedAt": 1795139483184
+      "checkedAt": 1796228420031
     },
     "nb6cdb0f181a1": {
       "key": "nb6cdb0f181a1",
@@ -718,7 +1080,7 @@
       "publishedAt": "2026-11-09T21:06:31+09:00",
       "url": "https://note.com/nero_notelover/n/nb6cdb0f181a1",
       "unresolved": [],
-      "checkedAt": 1795139487010
+      "checkedAt": 1796228424423
     },
     "nc4d3fb9cfec3": {
       "key": "nc4d3fb9cfec3",
@@ -763,7 +1125,7 @@
       "publishedAt": "2026-11-05T08:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/nf6d9a0a7fc46",
       "unresolved": [],
-      "checkedAt": 1795139495333
+      "checkedAt": 1796228426868
     },
     "n7d0e4ca8bc70": {
       "key": "n7d0e4ca8bc70",
@@ -878,7 +1240,7 @@
           ]
         }
       ],
-      "checkedAt": 1796117452697
+      "checkedAt": 1796228428661
     },
     "nd47eb46636f3": {
       "key": "nd47eb46636f3",
@@ -914,7 +1276,7 @@
       "publishedAt": "2026-10-30T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/nfa7b2615b2e1",
       "unresolved": [],
-      "checkedAt": 1795578037422
+      "checkedAt": 1796228431503
     },
     "na49c548a0363": {
       "key": "na49c548a0363",
@@ -986,7 +1348,7 @@
       "publishedAt": "2026-10-26T08:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n2d77b106b5fa",
       "unresolved": [],
-      "checkedAt": 1795578044001
+      "checkedAt": 1796228433965
     },
     "n204d9285366f": {
       "key": "n204d9285366f",
@@ -1022,7 +1384,7 @@
       "publishedAt": "2026-10-23T07:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n6a638b4cdc9c",
       "unresolved": [],
-      "checkedAt": 1795578047929
+      "checkedAt": 1796228436987
     },
     "ndf701a30f804": {
       "key": "ndf701a30f804",
@@ -1076,7 +1438,7 @@
       "publishedAt": "2026-10-17T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n045caddfdeb2",
       "unresolved": [],
-      "checkedAt": 1795139549502
+      "checkedAt": 1796228440977
     },
     "n599b78d349cb": {
       "key": "n599b78d349cb",
@@ -1112,7 +1474,7 @@
       "publishedAt": "2026-10-14T23:47:05+09:00",
       "url": "https://note.com/nero_notelover/n/n6c980c7258f4",
       "unresolved": [],
-      "checkedAt": 1795139557044
+      "checkedAt": 1796228453249
     },
     "nfaa6a8e6b0f0": {
       "key": "nfaa6a8e6b0f0",
@@ -1160,7 +1522,7 @@
           ]
         }
       ],
-      "checkedAt": 1796117453724
+      "checkedAt": 1796228454383
     },
     "ncf8842e9aace": {
       "key": "ncf8842e9aace",
@@ -1237,7 +1599,7 @@
           ]
         }
       ],
-      "checkedAt": 1796117454577
+      "checkedAt": 1796228455278
     },
     "n2499a4347e8e": {
       "key": "n2499a4347e8e",
@@ -1282,7 +1644,7 @@
       "publishedAt": "2026-10-07T22:34:55+09:00",
       "url": "https://note.com/nero_notelover/n/ne84e56557461",
       "unresolved": [],
-      "checkedAt": 1795578067947
+      "checkedAt": 1796228458991
     },
     "n2c5543293164": {
       "key": "n2c5543293164",
@@ -1345,7 +1707,7 @@
       "publishedAt": "2026-09-30T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n03732162963e",
       "unresolved": [],
-      "checkedAt": 1795578076894
+      "checkedAt": 1796228466265
     },
     "n5ac2f0f56308": {
       "key": "n5ac2f0f56308",
@@ -1363,7 +1725,7 @@
       "publishedAt": "2026-09-29T06:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n40e1bc7d811c",
       "unresolved": [],
-      "checkedAt": 1795578081192
+      "checkedAt": 1796228469977
     },
     "n7a4123fca48b": {
       "key": "n7a4123fca48b",
@@ -1417,7 +1779,7 @@
       "publishedAt": "2026-09-27T19:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/nf558f15df86a",
       "unresolved": [],
-      "checkedAt": 1795578084051
+      "checkedAt": 1796228472456
     },
     "nfc54ff2e660e": {
       "key": "nfc54ff2e660e",
@@ -1426,7 +1788,7 @@
       "publishedAt": "2026-09-27T18:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/nfc54ff2e660e",
       "unresolved": [],
-      "checkedAt": 1795578087119
+      "checkedAt": 1796228475399
     },
     "n5cef5558a49a": {
       "key": "n5cef5558a49a",
@@ -1471,7 +1833,7 @@
       "publishedAt": "2026-09-23T10:20:53+09:00",
       "url": "https://note.com/nero_notelover/n/n5d373c663477",
       "unresolved": [],
-      "checkedAt": 1795578095778
+      "checkedAt": 1796228484877
     },
     "nd0af429284a2": {
       "key": "nd0af429284a2",
@@ -1525,7 +1887,7 @@
       "publishedAt": "2026-09-18T06:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/nb83d60ff76e2",
       "unresolved": [],
-      "checkedAt": 1795578100056
+      "checkedAt": 1796228489392
     },
     "n36212bf7056f": {
       "key": "n36212bf7056f",
@@ -1561,7 +1923,7 @@
       "publishedAt": "2026-09-16T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n3f3d1a8de329",
       "unresolved": [],
-      "checkedAt": 1795139585153
+      "checkedAt": 1796228496204
     },
     "neb1acdcd5049": {
       "key": "neb1acdcd5049",
@@ -1692,7 +2054,7 @@
           ]
         }
       ],
-      "checkedAt": 1796117496362
+      "checkedAt": 1796228497012
     },
     "n412a21c4ca4c": {
       "key": "n412a21c4ca4c",
@@ -1814,7 +2176,7 @@
           ]
         }
       ],
-      "checkedAt": 1796117497049
+      "checkedAt": 1796228497883
     },
     "nfaa8ad059650": {
       "key": "nfaa8ad059650",
@@ -1877,7 +2239,7 @@
       "publishedAt": "2026-08-26T12:05:23+09:00",
       "url": "https://note.com/nero_notelover/n/n29e9faebb23e",
       "unresolved": [],
-      "checkedAt": 1795225278754
+      "checkedAt": 1796228503583
     },
     "n524047479f3f": {
       "key": "n524047479f3f",
