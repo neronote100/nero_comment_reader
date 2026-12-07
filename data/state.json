@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "nero_notelover",
-  "updatedAt": "2026-12-06T01:52:16.854Z",
+  "updatedAt": "2026-12-07T01:59:16.969Z",
   "articles": {
     "na05483f7254c": {
       "key": "na05483f7254c",
@@ -15,7 +15,7 @@
           "parentKey": "",
           "authorUrlname": "futurelnve5r",
           "authorName": "Labo.（17）",
-          "avatar": "https://assets.st-note.com/production/uploads/images/337165201/profile_8f39bb291069e418971e986f02f93d99.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "avatar": "https://assets.st-note.com/production/uploads/images/345857806/profile_6743954efb71e970c55d09b2525449a2.png?fit=bounds&format=jpeg&quality=85&width=330",
           "body": "よし！目標出来たので記録更新がんばります😆",
           "publishedAt": "2026-12-05T22:34:21.813+09:00",
           "isRoot": true,
@@ -53,7 +53,7 @@
           ]
         }
       ],
-      "checkedAt": 1796521826940
+      "checkedAt": 1796608704990
     },
     "n01702702b270": {
       "key": "n01702702b270",
@@ -83,7 +83,7 @@
           ]
         }
       ],
-      "checkedAt": 1796521831387
+      "checkedAt": 1796608705472
     },
     "n69f4e54185db": {
       "key": "n69f4e54185db",
@@ -142,7 +142,7 @@
           ]
         }
       ],
-      "checkedAt": 1796521831822
+      "checkedAt": 1796608705923
     },
     "nc31b108151a4": {
       "key": "nc31b108151a4",
@@ -156,7 +156,7 @@
           "parentKey": "",
           "authorUrlname": "futurelnve5r",
           "authorName": "Labo.（17）",
-          "avatar": "https://assets.st-note.com/production/uploads/images/337165201/profile_8f39bb291069e418971e986f02f93d99.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "avatar": "https://assets.st-note.com/production/uploads/images/345857806/profile_6743954efb71e970c55d09b2525449a2.png?fit=bounds&format=jpeg&quality=85&width=330",
           "body": "すごいでしょ？\nもうこれ以上の得点は厳しいです💦",
           "publishedAt": "2026-12-03T14:34:48.538+09:00",
           "isRoot": false,
@@ -176,7 +176,7 @@
           "parentKey": "",
           "authorUrlname": "mild_sheep8979",
           "authorName": "アメリ🐈️",
-          "avatar": "https://assets.st-note.com/production/uploads/images/245678157/profile_8fdb5f0ad5e789a891c5fbe2017ef96d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "avatar": "https://assets.st-note.com/production/uploads/images/345464830/profile_788911e9b759a287fce9cf4816f6f7f2.jpg?fit=bounds&format=jpeg&quality=85&width=330",
           "body": "王子ー！😆💕\n100日目、おめでとうございます🤗✨️\nジョニーの登場に、毎回笑ってしまう🤣🦍\nどんどん人気者になっている王子だけど　面白いとこは変わってなくて安心します😁✨️\nラストの王子、めっちゃ美青年でイケメンー😍💕\n初期の頃の、コメント制限くらってた王子の必死さと\n正反対で面白いですね🤣✨️\nこれからも、面白い王子でいて下さい😆💕\nずっと仲良くして下さいねー🥰💕",
           "publishedAt": "2026-12-03T00:11:45.326+09:00",
           "isRoot": true,
@@ -372,12 +372,12 @@
           ]
         }
       ],
-      "checkedAt": 1796521836917
+      "checkedAt": 1796608706783
     },
     "necf4c6231c07": {
       "key": "necf4c6231c07",
       "title": "🌙 クリスマス、思いっきり楽しもう！！｜ハートフルツリー開幕🎄",
-      "commentCount": 29,
+      "commentCount": 30,
       "publishedAt": "2026-12-01T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/necf4c6231c07",
       "unresolved": [
@@ -420,9 +420,29 @@
           "pendingBodies": [
             "ゴリラブ💕🎼✨"
           ]
+        },
+        {
+          "key": "nc35d207287c94",
+          "parentKey": "",
+          "authorUrlname": "yokayoka5103",
+          "authorName": "まるよか│胸なし女の日常実験",
+          "avatar": "https://assets.st-note.com/production/uploads/images/222786932/profile_7cd7089df475a85f46c7b0af61dddfe1.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "君に好きって伝えたい　記事書きました😄\n\nhttps://note.com/yokayoka5103/n/n37d86603dee2\n\nハートフルツリー　よろしくお願いします🙇",
+          "publishedAt": "2026-12-07T06:21:11.735+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "nc35d207287c94",
+          "rootAuthorUrlname": "yokayoka5103",
+          "rootBody": "君に好きって伝えたい　記事書きました😄\n\nhttps://note.com/yokayoka5103/n/n37d86603dee2\n\nハートフルツリー　よろしくお願いします🙇",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "君に好きって伝えたい　記事書きました😄\n\nhttps://note.com/yokayoka5103/n/n37d86603dee2\n\nハートフルツリー　よろしくお願いします🙇"
+          ]
         }
       ],
-      "checkedAt": 1796521838107
+      "checkedAt": 1796608710692
     },
     "n5b3d3b017a43": {
       "key": "n5b3d3b017a43",
@@ -674,7 +694,7 @@
           ]
         }
       ],
-      "checkedAt": 1796521838824
+      "checkedAt": 1796608711302
     },
     "n2c8766a2444c": {
       "key": "n2c8766a2444c",
@@ -724,7 +744,7 @@
           ]
         }
       ],
-      "checkedAt": 1796521840062
+      "checkedAt": 1796608712344
     },
     "nc958326f02af": {
       "key": "nc958326f02af",
@@ -775,7 +795,7 @@
           ]
         }
       ],
-      "checkedAt": 1796521844256
+      "checkedAt": 1796608713071
     },
     "n49de957ab0eb": {
       "key": "n49de957ab0eb",
@@ -865,7 +885,7 @@
           ]
         }
       ],
-      "checkedAt": 1796521847140
+      "checkedAt": 1796608715213
     },
     "n75e933c80ef1": {
       "key": "n75e933c80ef1",
@@ -879,7 +899,7 @@
           "parentKey": "",
           "authorUrlname": "futurelnve5r",
           "authorName": "Labo.（17）",
-          "avatar": "https://assets.st-note.com/production/uploads/images/337165201/profile_8f39bb291069e418971e986f02f93d99.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "avatar": "https://assets.st-note.com/production/uploads/images/345857806/profile_6743954efb71e970c55d09b2525449a2.png?fit=bounds&format=jpeg&quality=85&width=330",
           "body": "ジョニーいいゴリラ🦍\nバナナあげたい🍌\n\n音ゲーは自分が楽しめる難易度に設定しました！\n中には難しいやつもありますが💦\n楽しく遊んでもらえたら嬉しいです☺️",
           "publishedAt": "2026-11-26T22:53:30.223+09:00",
           "isRoot": false,
@@ -915,7 +935,7 @@
           ]
         }
       ],
-      "checkedAt": 1796521848103
+      "checkedAt": 1796608716027
     },
     "n36cd6f5a5428": {
       "key": "n36cd6f5a5428",
@@ -924,7 +944,7 @@
       "publishedAt": "2026-11-25T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n36cd6f5a5428",
       "unresolved": [],
-      "checkedAt": 1795748563575
+      "checkedAt": 1796608722581
     },
     "n3f50d6efe681": {
       "key": "n3f50d6efe681",
@@ -954,7 +974,7 @@
           ]
         }
       ],
-      "checkedAt": 1796521848690
+      "checkedAt": 1796608723108
     },
     "nb102e84f518c": {
       "key": "nb102e84f518c",
@@ -984,7 +1004,7 @@
           ]
         }
       ],
-      "checkedAt": 1796521849253
+      "checkedAt": 1796608723600
     },
     "n39c1ee7cf1a4": {
       "key": "n39c1ee7cf1a4",
@@ -1016,7 +1036,7 @@
           "parentKey": "",
           "authorUrlname": "mild_sheep8979",
           "authorName": "アメリ🐈️",
-          "avatar": "https://assets.st-note.com/production/uploads/images/245678157/profile_8fdb5f0ad5e789a891c5fbe2017ef96d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "avatar": "https://assets.st-note.com/production/uploads/images/345464830/profile_788911e9b759a287fce9cf4816f6f7f2.jpg?fit=bounds&format=jpeg&quality=85&width=330",
           "body": "王子ー🥹✨️\nえー😭✨️まさか感動回だったなんてー🍊🍊✨️\nなんだか、ジーンとしました🥹✨️\n２人で食べると甘くなるって\n分かる気がします✨️\n素敵なストーリーを\nありがとうございます🥰💕\n\n王子がジョニーに変身している動画は笑いました🤣✨️",
           "publishedAt": "2026-11-25T21:40:05.400+09:00",
           "isRoot": true,
@@ -1032,7 +1052,7 @@
           ]
         }
       ],
-      "checkedAt": 1796521849776
+      "checkedAt": 1796608724094
     },
     "n51014fa77407": {
       "key": "n51014fa77407",
@@ -1107,7 +1127,7 @@
           ]
         }
       ],
-      "checkedAt": 1796521850361
+      "checkedAt": 1796608724656
     },
     "ne99bc9a9df81": {
       "key": "ne99bc9a9df81",
@@ -1164,7 +1184,7 @@
           ]
         }
       ],
-      "checkedAt": 1796521850865
+      "checkedAt": 1796608725161
     },
     "ncb723bf4808c": {
       "key": "ncb723bf4808c",
@@ -1277,7 +1297,7 @@
     "n9ac31804edbf": {
       "key": "n9ac31804edbf",
       "title": "【参加受付】🌙月夜の広場│王子の共同運営マガジン",
-      "commentCount": 194,
+      "commentCount": 195,
       "publishedAt": "2026-11-01T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n9ac31804edbf",
       "unresolved": [
@@ -1300,9 +1320,29 @@
           "pendingBodies": [
             "参加希望します。\n過去記事でも大丈夫ですか？\nよろしくお願いいたします。"
           ]
+        },
+        {
+          "key": "ncc9d78f1da93c",
+          "parentKey": "",
+          "authorUrlname": "lotomaster",
+          "authorName": "ロト１等当選研究会",
+          "avatar": "https://assets.st-note.com/production/uploads/images/306017462/profile_78bd8d57642cb1a9c9e9f0f6a6c020cc.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はじめまして。\n共同運営マガジンに参加希望です。\nよろしくお願いいたします。",
+          "publishedAt": "2026-12-06T20:27:19.132+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "ncc9d78f1da93c",
+          "rootAuthorUrlname": "lotomaster",
+          "rootBody": "はじめまして。\n共同運営マガジンに参加希望です。\nよろしくお願いいたします。",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "はじめまして。\n共同運営マガジンに参加希望です。\nよろしくお願いいたします。"
+          ]
         }
       ],
-      "checkedAt": 1796521853508
+      "checkedAt": 1796608749994
     },
     "nd47eb46636f3": {
       "key": "nd47eb46636f3",
@@ -1347,7 +1387,7 @@
       "publishedAt": "2026-10-30T07:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/na49c548a0363",
       "unresolved": [],
-      "checkedAt": 1795578038169
+      "checkedAt": 1796608751324
     },
     "n92ed11ea0560": {
       "key": "n92ed11ea0560",
@@ -1584,7 +1624,7 @@
           ]
         }
       ],
-      "checkedAt": 1796521868683
+      "checkedAt": 1796608752136
     },
     "ncf8842e9aace": {
       "key": "ncf8842e9aace",
@@ -1661,7 +1701,7 @@
           ]
         }
       ],
-      "checkedAt": 1796521869555
+      "checkedAt": 1796608752926
     },
     "n2499a4347e8e": {
       "key": "n2499a4347e8e",
@@ -2116,7 +2156,7 @@
           ]
         }
       ],
-      "checkedAt": 1796521912058
+      "checkedAt": 1796608753505
     },
     "n412a21c4ca4c": {
       "key": "n412a21c4ca4c",
@@ -2200,7 +2240,7 @@
           ]
         }
       ],
-      "checkedAt": 1796521919549
+      "checkedAt": 1796608754026
     },
     "n97c10adc3c53": {
       "key": "n97c10adc3c53",
@@ -2259,7 +2299,7 @@
           ]
         }
       ],
-      "checkedAt": 1796521920360
+      "checkedAt": 1796608754864
     },
     "nfaa8ad059650": {
       "key": "nfaa8ad059650",
@@ -2289,7 +2329,7 @@
           ]
         }
       ],
-      "checkedAt": 1796521922662
+      "checkedAt": 1796608755456
     },
     "n86b5496315de": {
       "key": "n86b5496315de",
@@ -2319,7 +2359,7 @@
           ]
         }
       ],
-      "checkedAt": 1796521926820
+      "checkedAt": 1796608756094
     },
     "ndd494d647290": {
       "key": "ndd494d647290",
@@ -2349,7 +2389,7 @@
           ]
         }
       ],
-      "checkedAt": 1796521930670
+      "checkedAt": 1796608756788
     },
     "nf3373cf3cf34": {
       "key": "nf3373cf3cf34",
