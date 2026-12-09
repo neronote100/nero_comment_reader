@@ -1,16 +1,37 @@
 {
   "version": 1,
   "owner": "nero_notelover",
-  "updatedAt": "2026-12-08T06:51:11.604Z",
+  "updatedAt": "2026-12-09T04:57:46.209Z",
   "articles": {
     "n0d3b9821ffc7": {
       "key": "n0d3b9821ffc7",
       "title": "🌙王子、ちょっと夢を見てくるね。",
-      "commentCount": 45,
+      "commentCount": 61,
       "publishedAt": "2026-12-07T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n0d3b9821ffc7",
-      "unresolved": [],
-      "checkedAt": 1796712602872
+      "unresolved": [
+        {
+          "key": "nc265717a3061a",
+          "parentKey": "",
+          "authorUrlname": "ho_hi_fu",
+          "authorName": "ホーヒーフ🌼",
+          "avatar": "https://assets.st-note.com/production/uploads/images/332285014/profile_eeacd50a7cfcbd460d0cf72be2b69201.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "よかった！王子、間に合った🥹！\n実はハートフルツリーを３つも連投して、まだzooさんの企画に参加したのもあって、見てほしいです～ヽ(*´∀｀*)ﾉ\n…しつこくてごめんなさいけど、返信は大丈夫なので私の叫びを聞いてほしい🤭\n\nhttps://note.com/ho_hi_fu/n/n2968cd9cde23\n\nいつでも置いてありますからね🤗✨",
+          "publishedAt": "2026-12-09T10:20:35.044+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "nc265717a3061a",
+          "rootAuthorUrlname": "ho_hi_fu",
+          "rootBody": "よかった！王子、間に合った🥹！\n実はハートフルツリーを３つも連投して、まだzooさんの企画に参加したのもあって、見てほしいです～ヽ(*´∀｀*)ﾉ\n…しつこくてごめんなさいけど、返信は大丈夫なので私の叫びを聞いてほしい🤭\n\nhttps://note.com/ho_hi_fu/n/n2968cd9cde23\n\nいつでも置いてありますからね🤗✨",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "よかった！王子、間に合った🥹！\n実はハートフルツリーを３つも連投して、まだzooさんの企画に参加したのもあって、見てほしいです～ヽ(*´∀｀*)ﾉ\n…しつこくてごめんなさいけど、返信は大丈夫なので私の叫びを聞いてほしい🤭\n\nhttps://note.com/ho_hi_fu/n/n2968cd9cde23\n\nいつでも置いてありますからね🤗✨"
+          ]
+        }
+      ],
+      "checkedAt": 1796792244729
     },
     "na05483f7254c": {
       "key": "na05483f7254c",
@@ -65,7 +86,7 @@
           "key": "nc6450e23125d7",
           "parentKey": "",
           "authorUrlname": "zoohones",
-          "authorName": "☀️zoo ｜ 相互フォロー｜ ワンという猫の師匠ソルとnote初心者ステラの物語 📚　相互フォロー",
+          "authorName": "☀️zoo ｜ 相互フォロー｜ 猫のソルとnote初心者ステラの物語 📚",
           "avatar": "https://assets.st-note.com/production/uploads/images/344832954/profile_2aafcd2a6a2220598948cca1520680ce.png?fit=bounds&format=jpeg&quality=85&width=330",
           "body": "王子\n遅くなりましたが、\n紹介ありがとうございます♡\n好きを伝えるのは、こまめに、毎日、スピーディーに、けど、出来なくても、きっと言動で伝わりますよね❤️きっと☺️",
           "publishedAt": "2026-12-07T14:10:07.487+09:00",
@@ -102,7 +123,7 @@
           ]
         }
       ],
-      "checkedAt": 1796712603849
+      "checkedAt": 1796792245314
     },
     "n01702702b270": {
       "key": "n01702702b270",
@@ -132,7 +153,7 @@
           ]
         }
       ],
-      "checkedAt": 1796712604679
+      "checkedAt": 1796792245856
     },
     "n69f4e54185db": {
       "key": "n69f4e54185db",
@@ -194,7 +215,7 @@
           "key": "nc80659668b41c",
           "parentKey": "",
           "authorUrlname": "zoohones",
-          "authorName": "☀️zoo ｜ 相互フォロー｜ ワンという猫の師匠ソルとnote初心者ステラの物語 📚　相互フォロー",
+          "authorName": "☀️zoo ｜ 相互フォロー｜ 猫のソルとnote初心者ステラの物語 📚",
           "avatar": "https://assets.st-note.com/production/uploads/images/344832954/profile_2aafcd2a6a2220598948cca1520680ce.png?fit=bounds&format=jpeg&quality=85&width=330",
           "body": "王子のメンバーシップ\n2000円どころかそれ以上、\nお金の価値以上ですよ☺️",
           "publishedAt": "2026-12-08T08:08:26.734+09:00",
@@ -211,12 +232,12 @@
           ]
         }
       ],
-      "checkedAt": 1796712606662
+      "checkedAt": 1796792246442
     },
     "nc31b108151a4": {
       "key": "nc31b108151a4",
       "title": "🌙 100日経って、はじめての自己紹介。",
-      "commentCount": 36,
+      "commentCount": 37,
       "publishedAt": "2026-12-02T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/nc31b108151a4",
       "unresolved": [
@@ -439,9 +460,29 @@
           "pendingBodies": [
             "ネロ🌙王子✨\nはじめまして🎵\n\n遅らせばながら100日記念を\nお祝いにしにきました🙇\nおめでとうございます🎉\n\n収益化に向けてたくさんの\n努力や熱意を持って発信を\nしてくださっているので\nとても尊敬してます🎩\n\nプリンセスの事やご家族のことに\n触れるのは\n最初は抵抗ありますよね。\nそれでも勇気を出して、登場させてくれて応援したい！て思わせてくれるところはとても読んでいて楽しいです😆\n\n国語が苦手な感じしませんよ(´∀｀)\nむしろ、王子の言葉ひとつで\n救われた方達が何人もいると思います(*ﾟ∀ﾟ*)\n\nジョニーも応援してくださっているみたいですし\nこれからも王子らしく\n1年後も10年後もみんなで\n楽しく交流や活動を続けれていたら\n素敵だな、と思いました(//∇//)"
           ]
+        },
+        {
+          "key": "nc395263828b30",
+          "parentKey": "",
+          "authorUrlname": "mamanmafin",
+          "authorName": "ママンマフィン",
+          "avatar": "https://assets.st-note.com/production/uploads/images/223465348/profile_60a10c14d7fb9209cbb371bf4fbf2893.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ネロ🌙王子さま、note100日おめでとうございます。🎉✨♥️\n活動も順調そうで何よりです。\n\n多くのフォロワーさんとの交流も、王子の人徳があればこそ。\nこれからも素敵な王子として、皆さんの憧れでいてくださいね。😊♥️",
+          "publishedAt": "2026-12-08T21:10:28.691+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "nc395263828b30",
+          "rootAuthorUrlname": "mamanmafin",
+          "rootBody": "ネロ🌙王子さま、note100日おめでとうございます。🎉✨♥️\n活動も順調そうで何よりです。\n\n多くのフォロワーさんとの交流も、王子の人徳があればこそ。\nこれからも素敵な王子として、皆さんの憧れでいてくださいね。😊♥️",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "ネロ🌙王子さま、note100日おめでとうございます。🎉✨♥️\n活動も順調そうで何よりです。\n\n多くのフォロワーさんとの交流も、王子の人徳があればこそ。\nこれからも素敵な王子として、皆さんの憧れでいてくださいね。😊♥️"
+          ]
         }
       ],
-      "checkedAt": 1796712607857
+      "checkedAt": 1796792250340
     },
     "necf4c6231c07": {
       "key": "necf4c6231c07",
@@ -511,7 +552,7 @@
           ]
         }
       ],
-      "checkedAt": 1796712609138
+      "checkedAt": 1796792251590
     },
     "n5b3d3b017a43": {
       "key": "n5b3d3b017a43",
@@ -763,7 +804,7 @@
           ]
         }
       ],
-      "checkedAt": 1796712609862
+      "checkedAt": 1796792252225
     },
     "n2c8766a2444c": {
       "key": "n2c8766a2444c",
@@ -813,7 +854,7 @@
           ]
         }
       ],
-      "checkedAt": 1796712611233
+      "checkedAt": 1796792253048
     },
     "nc958326f02af": {
       "key": "nc958326f02af",
@@ -864,7 +905,7 @@
           ]
         }
       ],
-      "checkedAt": 1796712612054
+      "checkedAt": 1796792253783
     },
     "n49de957ab0eb": {
       "key": "n49de957ab0eb",
@@ -877,7 +918,7 @@
           "key": "ncc27eae8ec498",
           "parentKey": "",
           "authorUrlname": "oshikatsu_seaart",
-          "authorName": "OSHIKATSU | じゃじゃ馬SeaArt.AIイラストで初企画🎨✨",
+          "authorName": "OSHIKATSU | SeaArt.AIで百人一首イラスト🎨✨",
           "avatar": "https://assets.st-note.com/production/uploads/images/336601258/profile_23e1e939febe0b06b9f817a271d0f530.png?fit=bounds&format=jpeg&quality=85&width=330",
           "body": "王子様🌙が呼んだ方ですか🫣💦\nじゃあすっぴんダル着に\nなっちゃいますね🤭🤭🤭",
           "publishedAt": "2026-11-28T16:03:05.427+09:00",
@@ -954,7 +995,7 @@
           ]
         }
       ],
-      "checkedAt": 1796712615035
+      "checkedAt": 1796792255792
     },
     "n75e933c80ef1": {
       "key": "n75e933c80ef1",
@@ -1004,7 +1045,7 @@
           ]
         }
       ],
-      "checkedAt": 1796712615971
+      "checkedAt": 1796792256616
     },
     "n36cd6f5a5428": {
       "key": "n36cd6f5a5428",
@@ -1043,7 +1084,7 @@
           ]
         }
       ],
-      "checkedAt": 1796712616553
+      "checkedAt": 1796792257370
     },
     "nb102e84f518c": {
       "key": "nb102e84f518c",
@@ -1073,7 +1114,7 @@
           ]
         }
       ],
-      "checkedAt": 1796712617157
+      "checkedAt": 1796792257872
     },
     "n39c1ee7cf1a4": {
       "key": "n39c1ee7cf1a4",
@@ -1121,7 +1162,7 @@
           ]
         }
       ],
-      "checkedAt": 1796712617738
+      "checkedAt": 1796792258359
     },
     "n51014fa77407": {
       "key": "n51014fa77407",
@@ -1196,7 +1237,7 @@
           ]
         }
       ],
-      "checkedAt": 1796712618414
+      "checkedAt": 1796792258921
     },
     "ne99bc9a9df81": {
       "key": "ne99bc9a9df81",
@@ -1253,7 +1294,7 @@
           ]
         }
       ],
-      "checkedAt": 1796712618977
+      "checkedAt": 1796792259390
     },
     "ncb723bf4808c": {
       "key": "ncb723bf4808c",
@@ -1431,7 +1472,7 @@
           ]
         }
       ],
-      "checkedAt": 1796712648033
+      "checkedAt": 1796792261368
     },
     "nd47eb46636f3": {
       "key": "nd47eb46636f3",
@@ -1713,7 +1754,7 @@
           ]
         }
       ],
-      "checkedAt": 1796712660072
+      "checkedAt": 1796792262197
     },
     "ncf8842e9aace": {
       "key": "ncf8842e9aace",
@@ -1790,7 +1831,7 @@
           ]
         }
       ],
-      "checkedAt": 1796712660969
+      "checkedAt": 1796792262973
     },
     "n2499a4347e8e": {
       "key": "n2499a4347e8e",
@@ -2245,7 +2286,7 @@
           ]
         }
       ],
-      "checkedAt": 1796712661872
+      "checkedAt": 1796792263529
     },
     "n412a21c4ca4c": {
       "key": "n412a21c4ca4c",
@@ -2329,7 +2370,7 @@
           ]
         }
       ],
-      "checkedAt": 1796712662454
+      "checkedAt": 1796792264023
     },
     "n97c10adc3c53": {
       "key": "n97c10adc3c53",
@@ -2388,7 +2429,7 @@
           ]
         }
       ],
-      "checkedAt": 1796712663109
+      "checkedAt": 1796792264608
     },
     "nfaa8ad059650": {
       "key": "nfaa8ad059650",
@@ -2418,7 +2459,7 @@
           ]
         }
       ],
-      "checkedAt": 1796712663574
+      "checkedAt": 1796792265017
     },
     "n86b5496315de": {
       "key": "n86b5496315de",
@@ -2448,7 +2489,7 @@
           ]
         }
       ],
-      "checkedAt": 1796712664440
+      "checkedAt": 1796792265530
     },
     "ndd494d647290": {
       "key": "ndd494d647290",
@@ -2478,7 +2519,7 @@
           ]
         }
       ],
-      "checkedAt": 1796712664970
+      "checkedAt": 1796792266028
     },
     "nf3373cf3cf34": {
       "key": "nf3373cf3cf34",
