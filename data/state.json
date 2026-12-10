@@ -1,37 +1,37 @@
 {
   "version": 1,
   "owner": "nero_notelover",
-  "updatedAt": "2026-12-09T04:57:46.209Z",
+  "updatedAt": "2026-12-10T08:57:46.467Z",
   "articles": {
     "n0d3b9821ffc7": {
       "key": "n0d3b9821ffc7",
       "title": "🌙王子、ちょっと夢を見てくるね。",
-      "commentCount": 61,
+      "commentCount": 70,
       "publishedAt": "2026-12-07T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n0d3b9821ffc7",
       "unresolved": [
         {
-          "key": "nc265717a3061a",
+          "key": "ncdbf928b9fc31",
           "parentKey": "",
-          "authorUrlname": "ho_hi_fu",
-          "authorName": "ホーヒーフ🌼",
-          "avatar": "https://assets.st-note.com/production/uploads/images/332285014/profile_eeacd50a7cfcbd460d0cf72be2b69201.png?fit=bounds&format=jpeg&quality=85&width=330",
-          "body": "よかった！王子、間に合った🥹！\n実はハートフルツリーを３つも連投して、まだzooさんの企画に参加したのもあって、見てほしいです～ヽ(*´∀｀*)ﾉ\n…しつこくてごめんなさいけど、返信は大丈夫なので私の叫びを聞いてほしい🤭\n\nhttps://note.com/ho_hi_fu/n/n2968cd9cde23\n\nいつでも置いてありますからね🤗✨",
-          "publishedAt": "2026-12-09T10:20:35.044+09:00",
+          "authorUrlname": "kaorin_t",
+          "authorName": "谷口 香｜仕事で使える動画づくり",
+          "avatar": "https://assets.st-note.com/production/uploads/images/300318652/profile_ab5c1172678fff5bb01a320da75fd669.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ハートフルツリーを途中で終わらせるのではなく、主催者の皆さんに運営を引き継いで、参加作品もこれから大切に飾られるというところに、ネロさんの責任感を感じました。自分が離れたあとも企画が続いていくように道を整えているんですね。参加した皆さんにとっても、きっと嬉しい知らせだと思います🎄",
+          "publishedAt": "2026-12-10T17:21:15.419+09:00",
           "isRoot": true,
           "replyCount": 0,
           "creatorReplied": false,
           "creatorLiked": false,
-          "rootKey": "nc265717a3061a",
-          "rootAuthorUrlname": "ho_hi_fu",
-          "rootBody": "よかった！王子、間に合った🥹！\n実はハートフルツリーを３つも連投して、まだzooさんの企画に参加したのもあって、見てほしいです～ヽ(*´∀｀*)ﾉ\n…しつこくてごめんなさいけど、返信は大丈夫なので私の叫びを聞いてほしい🤭\n\nhttps://note.com/ho_hi_fu/n/n2968cd9cde23\n\nいつでも置いてありますからね🤗✨",
+          "rootKey": "ncdbf928b9fc31",
+          "rootAuthorUrlname": "kaorin_t",
+          "rootBody": "ハートフルツリーを途中で終わらせるのではなく、主催者の皆さんに運営を引き継いで、参加作品もこれから大切に飾られるというところに、ネロさんの責任感を感じました。自分が離れたあとも企画が続いていくように道を整えているんですね。参加した皆さんにとっても、きっと嬉しい知らせだと思います🎄",
           "pendingCount": 1,
           "pendingBodies": [
-            "よかった！王子、間に合った🥹！\n実はハートフルツリーを３つも連投して、まだzooさんの企画に参加したのもあって、見てほしいです～ヽ(*´∀｀*)ﾉ\n…しつこくてごめんなさいけど、返信は大丈夫なので私の叫びを聞いてほしい🤭\n\nhttps://note.com/ho_hi_fu/n/n2968cd9cde23\n\nいつでも置いてありますからね🤗✨"
+            "ハートフルツリーを途中で終わらせるのではなく、主催者の皆さんに運営を引き継いで、参加作品もこれから大切に飾られるというところに、ネロさんの責任感を感じました。自分が離れたあとも企画が続いていくように道を整えているんですね。参加した皆さんにとっても、きっと嬉しい知らせだと思います🎄"
           ]
         }
       ],
-      "checkedAt": 1796792244729
+      "checkedAt": 1796893046409
     },
     "na05483f7254c": {
       "key": "na05483f7254c",
@@ -123,7 +123,7 @@
           ]
         }
       ],
-      "checkedAt": 1796792245314
+      "checkedAt": 1796893047106
     },
     "n01702702b270": {
       "key": "n01702702b270",
@@ -153,7 +153,7 @@
           ]
         }
       ],
-      "checkedAt": 1796792245856
+      "checkedAt": 1796893047657
     },
     "n69f4e54185db": {
       "key": "n69f4e54185db",
@@ -232,7 +232,7 @@
           ]
         }
       ],
-      "checkedAt": 1796792246442
+      "checkedAt": 1796893048112
     },
     "nc31b108151a4": {
       "key": "nc31b108151a4",
@@ -482,7 +482,7 @@
           ]
         }
       ],
-      "checkedAt": 1796792250340
+      "checkedAt": 1796893049069
     },
     "necf4c6231c07": {
       "key": "necf4c6231c07",
@@ -552,7 +552,7 @@
           ]
         }
       ],
-      "checkedAt": 1796792251590
+      "checkedAt": 1796893050363
     },
     "n5b3d3b017a43": {
       "key": "n5b3d3b017a43",
@@ -804,7 +804,7 @@
           ]
         }
       ],
-      "checkedAt": 1796792252225
+      "checkedAt": 1796893051086
     },
     "n2c8766a2444c": {
       "key": "n2c8766a2444c",
@@ -854,7 +854,7 @@
           ]
         }
       ],
-      "checkedAt": 1796792253048
+      "checkedAt": 1796893052045
     },
     "nc958326f02af": {
       "key": "nc958326f02af",
@@ -905,7 +905,7 @@
           ]
         }
       ],
-      "checkedAt": 1796792253783
+      "checkedAt": 1796893052931
     },
     "n49de957ab0eb": {
       "key": "n49de957ab0eb",
@@ -995,7 +995,7 @@
           ]
         }
       ],
-      "checkedAt": 1796792255792
+      "checkedAt": 1796893055155
     },
     "n75e933c80ef1": {
       "key": "n75e933c80ef1",
@@ -1045,7 +1045,7 @@
           ]
         }
       ],
-      "checkedAt": 1796792256616
+      "checkedAt": 1796893056136
     },
     "n36cd6f5a5428": {
       "key": "n36cd6f5a5428",
@@ -1084,7 +1084,7 @@
           ]
         }
       ],
-      "checkedAt": 1796792257370
+      "checkedAt": 1796893056723
     },
     "nb102e84f518c": {
       "key": "nb102e84f518c",
@@ -1114,7 +1114,7 @@
           ]
         }
       ],
-      "checkedAt": 1796792257872
+      "checkedAt": 1796893057345
     },
     "n39c1ee7cf1a4": {
       "key": "n39c1ee7cf1a4",
@@ -1162,7 +1162,7 @@
           ]
         }
       ],
-      "checkedAt": 1796792258359
+      "checkedAt": 1796893057884
     },
     "n51014fa77407": {
       "key": "n51014fa77407",
@@ -1237,7 +1237,7 @@
           ]
         }
       ],
-      "checkedAt": 1796792258921
+      "checkedAt": 1796893058494
     },
     "ne99bc9a9df81": {
       "key": "ne99bc9a9df81",
@@ -1294,7 +1294,7 @@
           ]
         }
       ],
-      "checkedAt": 1796792259390
+      "checkedAt": 1796893059064
     },
     "ncb723bf4808c": {
       "key": "ncb723bf4808c",
@@ -1472,7 +1472,7 @@
           ]
         }
       ],
-      "checkedAt": 1796792261368
+      "checkedAt": 1796893061016
     },
     "nd47eb46636f3": {
       "key": "nd47eb46636f3",
@@ -1754,7 +1754,7 @@
           ]
         }
       ],
-      "checkedAt": 1796792262197
+      "checkedAt": 1796893061881
     },
     "ncf8842e9aace": {
       "key": "ncf8842e9aace",
@@ -1831,7 +1831,7 @@
           ]
         }
       ],
-      "checkedAt": 1796792262973
+      "checkedAt": 1796893062743
     },
     "n2499a4347e8e": {
       "key": "n2499a4347e8e",
@@ -2286,7 +2286,7 @@
           ]
         }
       ],
-      "checkedAt": 1796792263529
+      "checkedAt": 1796893063370
     },
     "n412a21c4ca4c": {
       "key": "n412a21c4ca4c",
@@ -2370,7 +2370,7 @@
           ]
         }
       ],
-      "checkedAt": 1796792264023
+      "checkedAt": 1796893063932
     },
     "n97c10adc3c53": {
       "key": "n97c10adc3c53",
@@ -2429,7 +2429,7 @@
           ]
         }
       ],
-      "checkedAt": 1796792264608
+      "checkedAt": 1796893064638
     },
     "nfaa8ad059650": {
       "key": "nfaa8ad059650",
@@ -2459,7 +2459,7 @@
           ]
         }
       ],
-      "checkedAt": 1796792265017
+      "checkedAt": 1796893065111
     },
     "n86b5496315de": {
       "key": "n86b5496315de",
@@ -2489,7 +2489,7 @@
           ]
         }
       ],
-      "checkedAt": 1796792265530
+      "checkedAt": 1796893065676
     },
     "ndd494d647290": {
       "key": "ndd494d647290",
@@ -2519,7 +2519,7 @@
           ]
         }
       ],
-      "checkedAt": 1796792266028
+      "checkedAt": 1796893066286
     },
     "nf3373cf3cf34": {
       "key": "nf3373cf3cf34",
