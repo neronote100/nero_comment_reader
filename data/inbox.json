@@ -1,29 +1,69 @@
 {
   "version": 1,
   "owner": "nero_notelover",
-  "updatedAt": "2026-12-10T08:57:46.467Z",
+  "updatedAt": "2026-12-11T10:34:05.659Z",
   "articleCount": 140,
-  "unresolvedCount": 65,
+  "unresolvedCount": 67,
   "failedArticles": 0,
   "items": [
     {
-      "id": "n0d3b9821ffc7:ncdbf928b9fc31",
+      "id": "n0d3b9821ffc7:nc1e30c164b8fa",
       "articleKey": "n0d3b9821ffc7",
       "articleTitle": "🌙王子、ちょっと夢を見てくるね。",
       "articleUrl": "https://note.com/nero_notelover/n/n0d3b9821ffc7",
       "articlePublishedAt": "2026-12-07T21:00:00+09:00",
-      "commentKey": "ncdbf928b9fc31",
-      "rootKey": "ncdbf928b9fc31",
-      "authorUrlname": "kaorin_t",
-      "authorName": "谷口 香｜仕事で使える動画づくり",
-      "avatar": "https://assets.st-note.com/production/uploads/images/300318652/profile_ab5c1172678fff5bb01a320da75fd669.png?fit=bounds&format=jpeg&quality=85&width=330",
-      "body": "ハートフルツリーを途中で終わらせるのではなく、主催者の皆さんに運営を引き継いで、参加作品もこれから大切に飾られるというところに、ネロさんの責任感を感じました。自分が離れたあとも企画が続いていくように道を整えているんですね。参加した皆さんにとっても、きっと嬉しい知らせだと思います🎄",
-      "publishedAt": "2026-12-10T17:21:15.419+09:00",
-      "rootAuthorUrlname": "kaorin_t",
-      "rootBody": "ハートフルツリーを途中で終わらせるのではなく、主催者の皆さんに運営を引き継いで、参加作品もこれから大切に飾られるというところに、ネロさんの責任感を感じました。自分が離れたあとも企画が続いていくように道を整えているんですね。参加した皆さんにとっても、きっと嬉しい知らせだと思います🎄",
+      "commentKey": "nc1e30c164b8fa",
+      "rootKey": "nc1e30c164b8fa",
+      "authorUrlname": "kai_shigoto",
+      "authorName": "kai｜元高校球児×IT技術者",
+      "avatar": "https://assets.st-note.com/production/uploads/images/324441832/profile_f99e6e58b3f2657ca182a4100f59f0db.png?fit=bounds&format=jpeg&quality=85&width=330",
+      "body": "王子の企画記事、交流、記事の構成など凄く勉強させていただきました。\n家庭やお仕事を第一に、まずはゆっくり休んでいただいて、将来また戻って頂けると嬉しいです✨️\n今までありがとうございました😸⚾️",
+      "publishedAt": "2026-12-11T18:12:28.551+09:00",
+      "rootAuthorUrlname": "kai_shigoto",
+      "rootBody": "王子の企画記事、交流、記事の構成など凄く勉強させていただきました。\n家庭やお仕事を第一に、まずはゆっくり休んでいただいて、将来また戻って頂けると嬉しいです✨️\n今までありがとうございました😸⚾️",
       "pendingCount": 1,
       "pendingBodies": [
-        "ハートフルツリーを途中で終わらせるのではなく、主催者の皆さんに運営を引き継いで、参加作品もこれから大切に飾られるというところに、ネロさんの責任感を感じました。自分が離れたあとも企画が続いていくように道を整えているんですね。参加した皆さんにとっても、きっと嬉しい知らせだと思います🎄"
+        "王子の企画記事、交流、記事の構成など凄く勉強させていただきました。\n家庭やお仕事を第一に、まずはゆっくり休んでいただいて、将来また戻って頂けると嬉しいです✨️\n今までありがとうございました😸⚾️"
+      ]
+    },
+    {
+      "id": "n9ac31804edbf:ncf863a7f09e55",
+      "articleKey": "n9ac31804edbf",
+      "articleTitle": "【参加受付】🌙月夜の広場│王子の共同運営マガジン",
+      "articleUrl": "https://note.com/nero_notelover/n/n9ac31804edbf",
+      "articlePublishedAt": "2026-11-01T21:00:00+09:00",
+      "commentKey": "ncf863a7f09e55",
+      "rootKey": "ncf863a7f09e55",
+      "authorUrlname": "minoru_shittoku",
+      "authorName": "みのる｜知ってる人だけ得する（知っ得）お金の話",
+      "avatar": "https://assets.st-note.com/production/uploads/images/319187864/profile_45b265a55337865ee35b2005398d51ce.png?fit=bounds&format=jpeg&quality=85&width=330",
+      "body": "はじめまして\n参加希望します\nよろしくお願いします。",
+      "publishedAt": "2026-12-11T08:20:47.350+09:00",
+      "rootAuthorUrlname": "minoru_shittoku",
+      "rootBody": "はじめまして\n参加希望します\nよろしくお願いします。",
+      "pendingCount": 1,
+      "pendingBodies": [
+        "はじめまして\n参加希望します\nよろしくお願いします。"
+      ]
+    },
+    {
+      "id": "n9ac31804edbf:nc3b1f25e50c3d",
+      "articleKey": "n9ac31804edbf",
+      "articleTitle": "【参加受付】🌙月夜の広場│王子の共同運営マガジン",
+      "articleUrl": "https://note.com/nero_notelover/n/n9ac31804edbf",
+      "articlePublishedAt": "2026-11-01T21:00:00+09:00",
+      "commentKey": "nc3b1f25e50c3d",
+      "rootKey": "nc3b1f25e50c3d",
+      "authorUrlname": "fresh_worm5762",
+      "authorName": "内科系外科医H",
+      "avatar": "https://assets.st-note.com/production/uploads/images/287890008/profile_20aa0f791777a6094039c06ee5c3f0e5.png?fit=bounds&format=jpeg&quality=85&width=330",
+      "body": "はじめまして。\n参加希望いたします。\nよろしくお願いします。",
+      "publishedAt": "2026-12-11T07:06:27.148+09:00",
+      "rootAuthorUrlname": "fresh_worm5762",
+      "rootBody": "はじめまして。\n参加希望いたします。\nよろしくお願いします。",
+      "pendingCount": 1,
+      "pendingBodies": [
+        "はじめまして。\n参加希望いたします。\nよろしくお願いします。"
       ]
     },
     {
