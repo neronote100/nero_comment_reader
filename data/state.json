@@ -1,37 +1,37 @@
 {
   "version": 1,
   "owner": "nero_notelover",
-  "updatedAt": "2026-12-11T10:34:05.659Z",
+  "updatedAt": "2026-12-12T10:43:24.163Z",
   "articles": {
     "n0d3b9821ffc7": {
       "key": "n0d3b9821ffc7",
       "title": "🌙王子、ちょっと夢を見てくるね。",
-      "commentCount": 73,
+      "commentCount": 74,
       "publishedAt": "2026-12-07T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n0d3b9821ffc7",
       "unresolved": [
         {
-          "key": "nc1e30c164b8fa",
+          "key": "nccf8f1272f21a",
           "parentKey": "",
-          "authorUrlname": "kai_shigoto",
-          "authorName": "kai｜元高校球児×IT技術者",
-          "avatar": "https://assets.st-note.com/production/uploads/images/324441832/profile_f99e6e58b3f2657ca182a4100f59f0db.png?fit=bounds&format=jpeg&quality=85&width=330",
-          "body": "王子の企画記事、交流、記事の構成など凄く勉強させていただきました。\n家庭やお仕事を第一に、まずはゆっくり休んでいただいて、将来また戻って頂けると嬉しいです✨️\n今までありがとうございました😸⚾️",
-          "publishedAt": "2026-12-11T18:12:28.551+09:00",
+          "authorUrlname": "wise_rat6355",
+          "authorName": "雪綴ゆき",
+          "avatar": "https://assets.st-note.com/production/uploads/images/274694854/profile_95e6f484eb21d58d8954f3c5f00b0df5.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "またお会いできる日を、楽しみにしていますね😊",
+          "publishedAt": "2026-12-12T15:28:06.739+09:00",
           "isRoot": true,
           "replyCount": 0,
           "creatorReplied": false,
           "creatorLiked": false,
-          "rootKey": "nc1e30c164b8fa",
-          "rootAuthorUrlname": "kai_shigoto",
-          "rootBody": "王子の企画記事、交流、記事の構成など凄く勉強させていただきました。\n家庭やお仕事を第一に、まずはゆっくり休んでいただいて、将来また戻って頂けると嬉しいです✨️\n今までありがとうございました😸⚾️",
+          "rootKey": "nccf8f1272f21a",
+          "rootAuthorUrlname": "wise_rat6355",
+          "rootBody": "またお会いできる日を、楽しみにしていますね😊",
           "pendingCount": 1,
           "pendingBodies": [
-            "王子の企画記事、交流、記事の構成など凄く勉強させていただきました。\n家庭やお仕事を第一に、まずはゆっくり休んでいただいて、将来また戻って頂けると嬉しいです✨️\n今までありがとうございました😸⚾️"
+            "またお会いできる日を、楽しみにしていますね😊"
           ]
         }
       ],
-      "checkedAt": 1796985044524
+      "checkedAt": 1797072055894
     },
     "na05483f7254c": {
       "key": "na05483f7254c",
@@ -86,7 +86,7 @@
           "key": "nc6450e23125d7",
           "parentKey": "",
           "authorUrlname": "zoohones",
-          "authorName": "☀️zoo ｜ 相互フォロー｜ 猫のソルとnote初心者ステラの物語 📚",
+          "authorName": "zoo ☀️｜ 相互フォロー｜ 猫のソルとnote初心者ステラの物語 📚",
           "avatar": "https://assets.st-note.com/production/uploads/images/344832954/profile_2aafcd2a6a2220598948cca1520680ce.png?fit=bounds&format=jpeg&quality=85&width=330",
           "body": "王子\n遅くなりましたが、\n紹介ありがとうございます♡\n好きを伝えるのは、こまめに、毎日、スピーディーに、けど、出来なくても、きっと言動で伝わりますよね❤️きっと☺️",
           "publishedAt": "2026-12-07T14:10:07.487+09:00",
@@ -123,7 +123,7 @@
           ]
         }
       ],
-      "checkedAt": 1796985045503
+      "checkedAt": 1797072056754
     },
     "n01702702b270": {
       "key": "n01702702b270",
@@ -153,7 +153,7 @@
           ]
         }
       ],
-      "checkedAt": 1796985046018
+      "checkedAt": 1797072057281
     },
     "n69f4e54185db": {
       "key": "n69f4e54185db",
@@ -215,7 +215,7 @@
           "key": "nc80659668b41c",
           "parentKey": "",
           "authorUrlname": "zoohones",
-          "authorName": "☀️zoo ｜ 相互フォロー｜ 猫のソルとnote初心者ステラの物語 📚",
+          "authorName": "zoo ☀️｜ 相互フォロー｜ 猫のソルとnote初心者ステラの物語 📚",
           "avatar": "https://assets.st-note.com/production/uploads/images/344832954/profile_2aafcd2a6a2220598948cca1520680ce.png?fit=bounds&format=jpeg&quality=85&width=330",
           "body": "王子のメンバーシップ\n2000円どころかそれ以上、\nお金の価値以上ですよ☺️",
           "publishedAt": "2026-12-08T08:08:26.734+09:00",
@@ -232,7 +232,7 @@
           ]
         }
       ],
-      "checkedAt": 1796985046794
+      "checkedAt": 1797072057684
     },
     "nc31b108151a4": {
       "key": "nc31b108151a4",
@@ -482,7 +482,7 @@
           ]
         }
       ],
-      "checkedAt": 1796985047687
+      "checkedAt": 1797072058747
     },
     "necf4c6231c07": {
       "key": "necf4c6231c07",
@@ -552,7 +552,7 @@
           ]
         }
       ],
-      "checkedAt": 1796985049177
+      "checkedAt": 1797072059864
     },
     "n5b3d3b017a43": {
       "key": "n5b3d3b017a43",
@@ -787,7 +787,7 @@
           "key": "ncbcd1a0b9dcad",
           "parentKey": "",
           "authorUrlname": "00irea00",
-          "authorName": "紡えり🐱 ⁂GPT遊びに夢中⁂",
+          "authorName": "紡えり🐱 12月11日〜20日までケーキにトッピング企画中🎂",
           "avatar": "https://assets.st-note.com/production/uploads/images/342567465/profile_fa86659feb9b05aebd31d2d33f7d9a2e.png?fit=bounds&format=jpeg&quality=85&width=330",
           "body": "王子🌙\n\nアンサーありがとうございました！！\nお疲れ様です😆✨\n\n王子からのアンサーを、今か今かと待っている方、沢山いたかと思います🤣\n\nハートフルツリー🎄に、続いていくのは、すごく素敵✨\n\nさぁ、誰になったのか……\n楽しみにしております😆\n\nギャルの次、流行るのはおじさん構文の予感！！🤣✨✨✨",
           "publishedAt": "2026-12-01T11:46:32.163+09:00",
@@ -804,7 +804,7 @@
           ]
         }
       ],
-      "checkedAt": 1796985049898
+      "checkedAt": 1797072060743
     },
     "n2c8766a2444c": {
       "key": "n2c8766a2444c",
@@ -854,12 +854,12 @@
           ]
         }
       ],
-      "checkedAt": 1796985050857
+      "checkedAt": 1797072061835
     },
     "nc958326f02af": {
       "key": "nc958326f02af",
       "title": "【11/30 12:20 全企画オープン】🌙【クリスマス企画】みんなで育てよう🎄│#ハートフルツリー",
-      "commentCount": 24,
+      "commentCount": 25,
       "publishedAt": "2026-11-28T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/nc958326f02af",
       "unresolved": [
@@ -903,9 +903,29 @@
           "pendingBodies": [
             "毎日少しずつ変わっていく\nクリスマスツリー　\n　いいですねえ　\nよろしく　お願いします"
           ]
+        },
+        {
+          "key": "nc13d31648b0fd",
+          "parentKey": "",
+          "authorUrlname": "fine_worm5368",
+          "authorName": "海藻うさぎ猫",
+          "avatar": "https://assets.st-note.com/production/uploads/images/324459751/profile_373bc09b34d600d22c48bac1689f4c16.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "わくわく💖☆*:.｡. o(≧▽≦)o .｡.:*☆",
+          "publishedAt": "2026-12-12T11:51:04.353+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "nc13d31648b0fd",
+          "rootAuthorUrlname": "fine_worm5368",
+          "rootBody": "わくわく💖☆*:.｡. o(≧▽≦)o .｡.:*☆",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "わくわく💖☆*:.｡. o(≧▽≦)o .｡.:*☆"
+          ]
         }
       ],
-      "checkedAt": 1796985052007
+      "checkedAt": 1797072065983
     },
     "n49de957ab0eb": {
       "key": "n49de957ab0eb",
@@ -995,7 +1015,7 @@
           ]
         }
       ],
-      "checkedAt": 1796985054558
+      "checkedAt": 1797072069029
     },
     "n75e933c80ef1": {
       "key": "n75e933c80ef1",
@@ -1045,7 +1065,7 @@
           ]
         }
       ],
-      "checkedAt": 1796985055465
+      "checkedAt": 1797072069883
     },
     "n36cd6f5a5428": {
       "key": "n36cd6f5a5428",
@@ -1084,7 +1104,7 @@
           ]
         }
       ],
-      "checkedAt": 1796985056072
+      "checkedAt": 1797072070545
     },
     "nb102e84f518c": {
       "key": "nb102e84f518c",
@@ -1114,7 +1134,7 @@
           ]
         }
       ],
-      "checkedAt": 1796985056622
+      "checkedAt": 1797072071311
     },
     "n39c1ee7cf1a4": {
       "key": "n39c1ee7cf1a4",
@@ -1123,7 +1143,7 @@
       "publishedAt": "2026-11-22T21:30:00+09:00",
       "url": "https://note.com/nero_notelover/n/n39c1ee7cf1a4",
       "unresolved": [],
-      "checkedAt": 1796228399552
+      "checkedAt": 1797072077553
     },
     "nb110801f9eac": {
       "key": "nb110801f9eac",
@@ -1162,7 +1182,7 @@
           ]
         }
       ],
-      "checkedAt": 1796985062332
+      "checkedAt": 1797072078067
     },
     "n51014fa77407": {
       "key": "n51014fa77407",
@@ -1198,7 +1218,7 @@
       "publishedAt": "2026-11-17T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n8c649c95cf33",
       "unresolved": [],
-      "checkedAt": 1796438120801
+      "checkedAt": 1797072087624
     },
     "ne6a014965724": {
       "key": "ne6a014965724",
@@ -1237,7 +1257,7 @@
           ]
         }
       ],
-      "checkedAt": 1796985077333
+      "checkedAt": 1797072088420
     },
     "ne99bc9a9df81": {
       "key": "ne99bc9a9df81",
@@ -1246,7 +1266,7 @@
       "publishedAt": "2026-11-14T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/ne99bc9a9df81",
       "unresolved": [],
-      "checkedAt": 1796438125041
+      "checkedAt": 1797072092592
     },
     "n2274f8a62a5d": {
       "key": "n2274f8a62a5d",
@@ -1294,7 +1314,7 @@
           ]
         }
       ],
-      "checkedAt": 1796985084237
+      "checkedAt": 1797072093297
     },
     "ncb723bf4808c": {
       "key": "ncb723bf4808c",
@@ -1384,7 +1404,7 @@
       "publishedAt": "2026-11-03T07:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/nbe088c1cdd79",
       "unresolved": [],
-      "checkedAt": 1795834388372
+      "checkedAt": 1797072096052
     },
     "n91c03cdd9338": {
       "key": "n91c03cdd9338",
@@ -1393,7 +1413,7 @@
       "publishedAt": "2026-11-02T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n91c03cdd9338",
       "unresolved": [],
-      "checkedAt": 1796438129519
+      "checkedAt": 1797072100260
     },
     "n7dafe723e128": {
       "key": "n7dafe723e128",
@@ -1407,7 +1427,7 @@
     "n9ac31804edbf": {
       "key": "n9ac31804edbf",
       "title": "【参加受付】🌙月夜の広場│王子の共同運営マガジン",
-      "commentCount": 198,
+      "commentCount": 199,
       "publishedAt": "2026-11-01T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n9ac31804edbf",
       "unresolved": [
@@ -1510,9 +1530,29 @@
           "pendingBodies": [
             "はじめまして\n参加希望します\nよろしくお願いします。"
           ]
+        },
+        {
+          "key": "nce9be2afe51c9",
+          "parentKey": "",
+          "authorUrlname": "hikehokkaido",
+          "authorName": "Hokkaido Nature Walker",
+          "avatar": "https://assets.st-note.com/production/uploads/images/334105299/profile_30c1b37e10136b894672fdad130151d8.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "はじめまして 。参加希望します \nよろしくお願いします。",
+          "publishedAt": "2026-12-12T13:30:00.595+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "nce9be2afe51c9",
+          "rootAuthorUrlname": "hikehokkaido",
+          "rootBody": "はじめまして 。参加希望します \nよろしくお願いします。",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "はじめまして 。参加希望します \nよろしくお願いします。"
+          ]
         }
       ],
-      "checkedAt": 1796985119827
+      "checkedAt": 1797072130341
     },
     "nd47eb46636f3": {
       "key": "nd47eb46636f3",
@@ -1602,7 +1642,7 @@
       "publishedAt": "2026-10-27T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/nce0eaef2ecff",
       "unresolved": [],
-      "checkedAt": 1796438160433
+      "checkedAt": 1797072140362
     },
     "nabd2c1f9084e": {
       "key": "nabd2c1f9084e",
@@ -1611,7 +1651,7 @@
       "publishedAt": "2026-10-27T07:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/nabd2c1f9084e",
       "unresolved": [],
-      "checkedAt": 1796438162650
+      "checkedAt": 1797072143189
     },
     "n2d77b106b5fa": {
       "key": "n2d77b106b5fa",
@@ -1638,7 +1678,7 @@
       "publishedAt": "2026-10-25T07:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/nd4818ee00393",
       "unresolved": [],
-      "checkedAt": 1796438165280
+      "checkedAt": 1797072146182
     },
     "nca840b916450": {
       "key": "nca840b916450",
@@ -1647,7 +1687,7 @@
       "publishedAt": "2026-10-24T07:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/nca840b916450",
       "unresolved": [],
-      "checkedAt": 1796438169091
+      "checkedAt": 1797072151091
     },
     "n6a638b4cdc9c": {
       "key": "n6a638b4cdc9c",
@@ -1683,7 +1723,7 @@
       "publishedAt": "2026-10-20T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n888d088cb751",
       "unresolved": [],
-      "checkedAt": 1796438174538
+      "checkedAt": 1797072157374
     },
     "n76a630334117": {
       "key": "n76a630334117",
@@ -1755,7 +1795,7 @@
       "publishedAt": "2026-10-13T21:00:01+09:00",
       "url": "https://note.com/nero_notelover/n/nfaa6a8e6b0f0",
       "unresolved": [],
-      "checkedAt": 1795834423985
+      "checkedAt": 1797072163705
     },
     "n47ddff9e7eec": {
       "key": "n47ddff9e7eec",
@@ -1794,7 +1834,7 @@
           ]
         }
       ],
-      "checkedAt": 1796985147080
+      "checkedAt": 1797072164871
     },
     "ncf8842e9aace": {
       "key": "ncf8842e9aace",
@@ -1871,7 +1911,7 @@
           ]
         }
       ],
-      "checkedAt": 1796985147964
+      "checkedAt": 1797072165706
     },
     "n2499a4347e8e": {
       "key": "n2499a4347e8e",
@@ -1934,7 +1974,7 @@
       "publishedAt": "2026-10-05T22:22:02+09:00",
       "url": "https://note.com/nero_notelover/n/n6b56b61e1fa1",
       "unresolved": [],
-      "checkedAt": 1796438185010
+      "checkedAt": 1797072177487
     },
     "nfec34a269814": {
       "key": "nfec34a269814",
@@ -2150,7 +2190,7 @@
       "publishedAt": "2026-09-18T23:01:24+09:00",
       "url": "https://note.com/nero_notelover/n/n7ddf9e8a58b9",
       "unresolved": [],
-      "checkedAt": 1795834436542
+      "checkedAt": 1797072186279
     },
     "nb83d60ff76e2": {
       "key": "nb83d60ff76e2",
@@ -2267,7 +2307,7 @@
       "publishedAt": "2026-09-08T22:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n656bdfab359b",
       "unresolved": [],
-      "checkedAt": 1795834442226
+      "checkedAt": 1797072191709
     },
     "n9d7208a2e4b4": {
       "key": "n9d7208a2e4b4",
@@ -2326,7 +2366,7 @@
           ]
         }
       ],
-      "checkedAt": 1796985230793
+      "checkedAt": 1797072192500
     },
     "n412a21c4ca4c": {
       "key": "n412a21c4ca4c",
@@ -2410,7 +2450,7 @@
           ]
         }
       ],
-      "checkedAt": 1796985239982
+      "checkedAt": 1797072193007
     },
     "n97c10adc3c53": {
       "key": "n97c10adc3c53",
@@ -2469,7 +2509,7 @@
           ]
         }
       ],
-      "checkedAt": 1796985240661
+      "checkedAt": 1797072193875
     },
     "nfaa8ad059650": {
       "key": "nfaa8ad059650",
@@ -2499,7 +2539,7 @@
           ]
         }
       ],
-      "checkedAt": 1796985241444
+      "checkedAt": 1797072194535
     },
     "n86b5496315de": {
       "key": "n86b5496315de",
@@ -2529,7 +2569,7 @@
           ]
         }
       ],
-      "checkedAt": 1796985241964
+      "checkedAt": 1797072195279
     },
     "ndd494d647290": {
       "key": "ndd494d647290",
@@ -2559,7 +2599,7 @@
           ]
         }
       ],
-      "checkedAt": 1796985242507
+      "checkedAt": 1797072195762
     },
     "nf3373cf3cf34": {
       "key": "nf3373cf3cf34",
@@ -2586,7 +2626,7 @@
       "publishedAt": "2026-08-26T22:47:33+09:00",
       "url": "https://note.com/nero_notelover/n/n46c95069af22",
       "unresolved": [],
-      "checkedAt": 1796438190116
+      "checkedAt": 1797072201231
     },
     "n29e9faebb23e": {
       "key": "n29e9faebb23e",
@@ -2613,7 +2653,7 @@
       "publishedAt": "2026-08-25T22:24:24+09:00",
       "url": "https://note.com/nero_notelover/n/nc013a3f5efb2",
       "unresolved": [],
-      "checkedAt": 1795834449156
+      "checkedAt": 1797072203983
     },
     "nffe4c9a31096": {
       "key": "nffe4c9a31096",
