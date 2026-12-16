@@ -1,7 +1,7 @@
 {
   "version": 1,
   "owner": "nero_notelover",
-  "updatedAt": "2026-12-15T15:04:15.680Z",
+  "updatedAt": "2026-12-16T09:18:31.945Z",
   "articles": {
     "n476e61b1d1c0": {
       "key": "n476e61b1d1c0",
@@ -651,7 +651,7 @@
           ]
         }
       ],
-      "checkedAt": 1797346949343
+      "checkedAt": 1797412603566
     },
     "n0d3b9821ffc7": {
       "key": "n0d3b9821ffc7",
@@ -752,7 +752,7 @@
           ]
         }
       ],
-      "checkedAt": 1797346950861
+      "checkedAt": 1797412604252
     },
     "n01702702b270": {
       "key": "n01702702b270",
@@ -782,7 +782,7 @@
           ]
         }
       ],
-      "checkedAt": 1797346951416
+      "checkedAt": 1797412604803
     },
     "n69f4e54185db": {
       "key": "n69f4e54185db",
@@ -861,7 +861,7 @@
           ]
         }
       ],
-      "checkedAt": 1797346951873
+      "checkedAt": 1797412605621
     },
     "nc31b108151a4": {
       "key": "nc31b108151a4",
@@ -1111,7 +1111,7 @@
           ]
         }
       ],
-      "checkedAt": 1797346952772
+      "checkedAt": 1797412606599
     },
     "necf4c6231c07": {
       "key": "necf4c6231c07",
@@ -1181,7 +1181,7 @@
           ]
         }
       ],
-      "checkedAt": 1797346953968
+      "checkedAt": 1797412607809
     },
     "n5b3d3b017a43": {
       "key": "n5b3d3b017a43",
@@ -1433,7 +1433,7 @@
           ]
         }
       ],
-      "checkedAt": 1797346954669
+      "checkedAt": 1797412608522
     },
     "n2c8766a2444c": {
       "key": "n2c8766a2444c",
@@ -1483,7 +1483,7 @@
           ]
         }
       ],
-      "checkedAt": 1797346955593
+      "checkedAt": 1797412609480
     },
     "nc958326f02af": {
       "key": "nc958326f02af",
@@ -1554,7 +1554,7 @@
           ]
         }
       ],
-      "checkedAt": 1797346956422
+      "checkedAt": 1797412610344
     },
     "n49de957ab0eb": {
       "key": "n49de957ab0eb",
@@ -1644,7 +1644,7 @@
           ]
         }
       ],
-      "checkedAt": 1797346958597
+      "checkedAt": 1797412612851
     },
     "n75e933c80ef1": {
       "key": "n75e933c80ef1",
@@ -1694,7 +1694,7 @@
           ]
         }
       ],
-      "checkedAt": 1797346959475
+      "checkedAt": 1797412613771
     },
     "n36cd6f5a5428": {
       "key": "n36cd6f5a5428",
@@ -1733,7 +1733,7 @@
           ]
         }
       ],
-      "checkedAt": 1797346960074
+      "checkedAt": 1797412614429
     },
     "nb102e84f518c": {
       "key": "nb102e84f518c",
@@ -1763,7 +1763,7 @@
           ]
         }
       ],
-      "checkedAt": 1797346960639
+      "checkedAt": 1797412615004
     },
     "n39c1ee7cf1a4": {
       "key": "n39c1ee7cf1a4",
@@ -1811,7 +1811,7 @@
           ]
         }
       ],
-      "checkedAt": 1797346961154
+      "checkedAt": 1797412615523
     },
     "n51014fa77407": {
       "key": "n51014fa77407",
@@ -1820,7 +1820,7 @@
       "publishedAt": "2026-11-19T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n51014fa77407",
       "unresolved": [],
-      "checkedAt": 1796228407297
+      "checkedAt": 1797412622242
     },
     "n11f2834cc32f": {
       "key": "n11f2834cc32f",
@@ -1886,7 +1886,7 @@
           ]
         }
       ],
-      "checkedAt": 1797346961781
+      "checkedAt": 1797412622852
     },
     "ne99bc9a9df81": {
       "key": "ne99bc9a9df81",
@@ -1943,7 +1943,7 @@
           ]
         }
       ],
-      "checkedAt": 1797346967669
+      "checkedAt": 1797412623427
     },
     "ncb723bf4808c": {
       "key": "ncb723bf4808c",
@@ -1952,7 +1952,7 @@
       "publishedAt": "2026-11-10T22:00:40+09:00",
       "url": "https://note.com/nero_notelover/n/ncb723bf4808c",
       "unresolved": [],
-      "checkedAt": 1796228420031
+      "checkedAt": 1797412627403
     },
     "nb6cdb0f181a1": {
       "key": "nb6cdb0f181a1",
@@ -1961,7 +1961,7 @@
       "publishedAt": "2026-11-09T21:06:31+09:00",
       "url": "https://note.com/nero_notelover/n/nb6cdb0f181a1",
       "unresolved": [],
-      "checkedAt": 1796228424423
+      "checkedAt": 1797412631596
     },
     "nc4d3fb9cfec3": {
       "key": "nc4d3fb9cfec3",
@@ -2006,7 +2006,7 @@
       "publishedAt": "2026-11-05T08:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/nf6d9a0a7fc46",
       "unresolved": [],
-      "checkedAt": 1796228426868
+      "checkedAt": 1797412633757
     },
     "n7d0e4ca8bc70": {
       "key": "n7d0e4ca8bc70",
@@ -2221,7 +2221,7 @@
           ]
         }
       ],
-      "checkedAt": 1797346995896
+      "checkedAt": 1797412635792
     },
     "nd47eb46636f3": {
       "key": "nd47eb46636f3",
@@ -2257,7 +2257,7 @@
       "publishedAt": "2026-10-30T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/nfa7b2615b2e1",
       "unresolved": [],
-      "checkedAt": 1796228431503
+      "checkedAt": 1797412638536
     },
     "na49c548a0363": {
       "key": "na49c548a0363",
@@ -2329,7 +2329,7 @@
       "publishedAt": "2026-10-26T08:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n2d77b106b5fa",
       "unresolved": [],
-      "checkedAt": 1796228433965
+      "checkedAt": 1797412640616
     },
     "n204d9285366f": {
       "key": "n204d9285366f",
@@ -2365,7 +2365,7 @@
       "publishedAt": "2026-10-23T07:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n6a638b4cdc9c",
       "unresolved": [],
-      "checkedAt": 1796228436987
+      "checkedAt": 1797412643603
     },
     "ndf701a30f804": {
       "key": "ndf701a30f804",
@@ -2419,7 +2419,7 @@
       "publishedAt": "2026-10-17T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n045caddfdeb2",
       "unresolved": [],
-      "checkedAt": 1796228440977
+      "checkedAt": 1797412647723
     },
     "n599b78d349cb": {
       "key": "n599b78d349cb",
@@ -2455,7 +2455,7 @@
       "publishedAt": "2026-10-14T23:47:05+09:00",
       "url": "https://note.com/nero_notelover/n/n6c980c7258f4",
       "unresolved": [],
-      "checkedAt": 1796228453249
+      "checkedAt": 1797412658142
     },
     "nfaa6a8e6b0f0": {
       "key": "nfaa6a8e6b0f0",
@@ -2503,7 +2503,7 @@
           ]
         }
       ],
-      "checkedAt": 1797347007731
+      "checkedAt": 1797412659371
     },
     "ncf8842e9aace": {
       "key": "ncf8842e9aace",
@@ -2580,7 +2580,7 @@
           ]
         }
       ],
-      "checkedAt": 1797347009064
+      "checkedAt": 1797412660239
     },
     "n2499a4347e8e": {
       "key": "n2499a4347e8e",
@@ -2625,7 +2625,7 @@
       "publishedAt": "2026-10-07T22:34:55+09:00",
       "url": "https://note.com/nero_notelover/n/ne84e56557461",
       "unresolved": [],
-      "checkedAt": 1796228458991
+      "checkedAt": 1797412664413
     },
     "n2c5543293164": {
       "key": "n2c5543293164",
@@ -2688,7 +2688,7 @@
       "publishedAt": "2026-09-30T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n03732162963e",
       "unresolved": [],
-      "checkedAt": 1796228466265
+      "checkedAt": 1797412672406
     },
     "n5ac2f0f56308": {
       "key": "n5ac2f0f56308",
@@ -2706,7 +2706,7 @@
       "publishedAt": "2026-09-29T06:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n40e1bc7d811c",
       "unresolved": [],
-      "checkedAt": 1796228469977
+      "checkedAt": 1797412676074
     },
     "n7a4123fca48b": {
       "key": "n7a4123fca48b",
@@ -2760,7 +2760,7 @@
       "publishedAt": "2026-09-27T19:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/nf558f15df86a",
       "unresolved": [],
-      "checkedAt": 1796228472456
+      "checkedAt": 1797412678417
     },
     "nfc54ff2e660e": {
       "key": "nfc54ff2e660e",
@@ -2769,7 +2769,7 @@
       "publishedAt": "2026-09-27T18:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/nfc54ff2e660e",
       "unresolved": [],
-      "checkedAt": 1796228475399
+      "checkedAt": 1797412681176
     },
     "n5cef5558a49a": {
       "key": "n5cef5558a49a",
@@ -2814,7 +2814,7 @@
       "publishedAt": "2026-09-23T10:20:53+09:00",
       "url": "https://note.com/nero_notelover/n/n5d373c663477",
       "unresolved": [],
-      "checkedAt": 1796228484877
+      "checkedAt": 1797412690787
     },
     "nd0af429284a2": {
       "key": "nd0af429284a2",
@@ -2868,7 +2868,7 @@
       "publishedAt": "2026-09-18T06:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/nb83d60ff76e2",
       "unresolved": [],
-      "checkedAt": 1796228489392
+      "checkedAt": 1797412696096
     },
     "n36212bf7056f": {
       "key": "n36212bf7056f",
@@ -2904,7 +2904,7 @@
       "publishedAt": "2026-09-16T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n3f3d1a8de329",
       "unresolved": [],
-      "checkedAt": 1796228496204
+      "checkedAt": 1797412702753
     },
     "neb1acdcd5049": {
       "key": "neb1acdcd5049",
@@ -3018,7 +3018,7 @@
           "key": "ncb00e48bc1fb8",
           "parentKey": "",
           "authorUrlname": "gay_impala1620",
-          "authorName": "ポラフ｜AI副業ログ｜12/15までクリスマス企画「クリスマスの贈りもの」開催中🎄",
+          "authorName": "ポラフ｜AI副業ログ",
           "avatar": "https://assets.st-note.com/production/uploads/images/342693467/profile_0908239344a103c98db5b4103bd26518.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
           "body": "王子さん、今回の記事、勉強になりました！🌙\n\n無料部分で特に印象に残ったのは、売る側が考える「これくらいの価値はある」という価格と、買う側が感じる「この人の記事に、この金額を払って大丈夫？」という気持ちは同じではない、という部分です。\n\n有料部分も拝読して、実際の販売経験をもとに価格や販売方法を考え、試していることがとても参考になりました！\n\nただ値上げするのではなく、価格を変えるタイミングや部数にも狙いがあるという視点は、今後自分が発信を続けていくうえでも意識したいです。\n\n僕もAI副業の実践記録を発信しているので、まずは自分の経験や数字を積み重ねながら、読者にとって価値のある記事とは何かを考えていきたいと思います😊\n\n貴重な実践記録をありがとうございました！🌙",
           "publishedAt": "2026-10-25T14:30:29.525+09:00",
@@ -3035,7 +3035,7 @@
           ]
         }
       ],
-      "checkedAt": 1797347046020
+      "checkedAt": 1797412703345
     },
     "n412a21c4ca4c": {
       "key": "n412a21c4ca4c",
@@ -3119,7 +3119,7 @@
           ]
         }
       ],
-      "checkedAt": 1797347046575
+      "checkedAt": 1797412703883
     },
     "n97c10adc3c53": {
       "key": "n97c10adc3c53",
@@ -3178,7 +3178,7 @@
           ]
         }
       ],
-      "checkedAt": 1797347047257
+      "checkedAt": 1797412704560
     },
     "nfaa8ad059650": {
       "key": "nfaa8ad059650",
@@ -3208,7 +3208,7 @@
           ]
         }
       ],
-      "checkedAt": 1797347047715
+      "checkedAt": 1797412705031
     },
     "n86b5496315de": {
       "key": "n86b5496315de",
@@ -3238,7 +3238,7 @@
           ]
         }
       ],
-      "checkedAt": 1797347048227
+      "checkedAt": 1797412705605
     },
     "ndd494d647290": {
       "key": "ndd494d647290",
@@ -3268,7 +3268,7 @@
           ]
         }
       ],
-      "checkedAt": 1797347048731
+      "checkedAt": 1797412706167
     },
     "nf3373cf3cf34": {
       "key": "nf3373cf3cf34",
@@ -3304,7 +3304,7 @@
       "publishedAt": "2026-08-26T12:05:23+09:00",
       "url": "https://note.com/nero_notelover/n/n29e9faebb23e",
       "unresolved": [],
-      "checkedAt": 1796228503583
+      "checkedAt": 1797412711763
     },
     "n524047479f3f": {
       "key": "n524047479f3f",
