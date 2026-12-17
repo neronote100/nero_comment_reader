@@ -1,12 +1,12 @@
 {
   "version": 1,
   "owner": "nero_notelover",
-  "updatedAt": "2026-12-16T09:18:31.945Z",
+  "updatedAt": "2026-12-17T01:33:30.696Z",
   "articles": {
     "n476e61b1d1c0": {
       "key": "n476e61b1d1c0",
       "title": "🌙 王子の音楽祭｜新曲7曲とnoteデビューカレンダー",
-      "commentCount": 32,
+      "commentCount": 33,
       "publishedAt": "2026-12-13T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n476e61b1d1c0",
       "unresolved": [
@@ -649,18 +649,59 @@
           "pendingBodies": [
             "お休みに入る前に、みんなが新しい仲間と出会えるデビューカレンダーまで残していくところが、ネロさんらしいですね。年が違っても同じ記念日をお祝いできるという発想も好きです。戻ってくる日を約束しなくても、また遊びたくなったときに遊べたらいいですね。今度は王子自身のために、好きなことを思いきり楽しんでください。またね🌙"
           ]
+        },
+        {
+          "key": "nc2ffdfd027c67",
+          "parentKey": "",
+          "authorUrlname": "yokayoka5103",
+          "authorName": "まるよか│胸なし女の日常実験",
+          "avatar": "https://assets.st-note.com/production/uploads/images/222786932/profile_7cd7089df475a85f46c7b0af61dddfe1.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "ネロ王子様✨は\nやっぱり、エンターティナーだなーと思いました😄\n最後まで、お優しい😢\nまたね🙋",
+          "publishedAt": "2026-12-16T23:08:54.749+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "nc2ffdfd027c67",
+          "rootAuthorUrlname": "yokayoka5103",
+          "rootBody": "ネロ王子様✨は\nやっぱり、エンターティナーだなーと思いました😄\n最後まで、お優しい😢\nまたね🙋",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "ネロ王子様✨は\nやっぱり、エンターティナーだなーと思いました😄\n最後まで、お優しい😢\nまたね🙋"
+          ]
         }
       ],
-      "checkedAt": 1797412603566
+      "checkedAt": 1797471032078
     },
     "n0d3b9821ffc7": {
       "key": "n0d3b9821ffc7",
       "title": "🌙王子、ちょっと夢を見てくるね。",
-      "commentCount": 75,
+      "commentCount": 76,
       "publishedAt": "2026-12-07T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n0d3b9821ffc7",
-      "unresolved": [],
-      "checkedAt": 1797346950201
+      "unresolved": [
+        {
+          "key": "nc5a5912e4029c",
+          "parentKey": "",
+          "authorUrlname": "kotaya_log",
+          "authorName": "こたや｜KOTAYA",
+          "avatar": "https://assets.st-note.com/production/uploads/images/285571277/profile_b1668dd03052745f7c30a1c858135b3d.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "家族が一番大事だから、仕方ないね～。\nだけど、またいつか丁度いい距離感で始められると良いね。",
+          "publishedAt": "2026-12-17T10:24:11.073+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "nc5a5912e4029c",
+          "rootAuthorUrlname": "kotaya_log",
+          "rootBody": "家族が一番大事だから、仕方ないね～。\nだけど、またいつか丁度いい距離感で始められると良いね。",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "家族が一番大事だから、仕方ないね～。\nだけど、またいつか丁度いい距離感で始められると良いね。"
+          ]
+        }
+      ],
+      "checkedAt": 1797471033271
     },
     "na05483f7254c": {
       "key": "na05483f7254c",
@@ -752,7 +793,7 @@
           ]
         }
       ],
-      "checkedAt": 1797412604252
+      "checkedAt": 1797471033966
     },
     "n01702702b270": {
       "key": "n01702702b270",
@@ -782,7 +823,7 @@
           ]
         }
       ],
-      "checkedAt": 1797412604803
+      "checkedAt": 1797471034505
     },
     "n69f4e54185db": {
       "key": "n69f4e54185db",
@@ -791,7 +832,7 @@
       "publishedAt": "2026-12-03T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n69f4e54185db",
       "unresolved": [],
-      "checkedAt": 1796438099536
+      "checkedAt": 1797471038246
     },
     "ncbda14551c06": {
       "key": "ncbda14551c06",
@@ -861,7 +902,7 @@
           ]
         }
       ],
-      "checkedAt": 1797412605621
+      "checkedAt": 1797471038728
     },
     "nc31b108151a4": {
       "key": "nc31b108151a4",
@@ -1111,7 +1152,7 @@
           ]
         }
       ],
-      "checkedAt": 1797412606599
+      "checkedAt": 1797471039698
     },
     "necf4c6231c07": {
       "key": "necf4c6231c07",
@@ -1181,7 +1222,7 @@
           ]
         }
       ],
-      "checkedAt": 1797412607809
+      "checkedAt": 1797471040963
     },
     "n5b3d3b017a43": {
       "key": "n5b3d3b017a43",
@@ -1433,7 +1474,7 @@
           ]
         }
       ],
-      "checkedAt": 1797412608522
+      "checkedAt": 1797471041689
     },
     "n2c8766a2444c": {
       "key": "n2c8766a2444c",
@@ -1483,7 +1524,7 @@
           ]
         }
       ],
-      "checkedAt": 1797412609480
+      "checkedAt": 1797471042702
     },
     "nc958326f02af": {
       "key": "nc958326f02af",
@@ -1554,7 +1595,7 @@
           ]
         }
       ],
-      "checkedAt": 1797412610344
+      "checkedAt": 1797471043576
     },
     "n49de957ab0eb": {
       "key": "n49de957ab0eb",
@@ -1644,7 +1685,7 @@
           ]
         }
       ],
-      "checkedAt": 1797412612851
+      "checkedAt": 1797471046192
     },
     "n75e933c80ef1": {
       "key": "n75e933c80ef1",
@@ -1694,7 +1735,7 @@
           ]
         }
       ],
-      "checkedAt": 1797412613771
+      "checkedAt": 1797471047460
     },
     "n36cd6f5a5428": {
       "key": "n36cd6f5a5428",
@@ -1733,7 +1774,7 @@
           ]
         }
       ],
-      "checkedAt": 1797412614429
+      "checkedAt": 1797471048061
     },
     "nb102e84f518c": {
       "key": "nb102e84f518c",
@@ -1763,7 +1804,7 @@
           ]
         }
       ],
-      "checkedAt": 1797412615004
+      "checkedAt": 1797471048646
     },
     "n39c1ee7cf1a4": {
       "key": "n39c1ee7cf1a4",
@@ -1811,7 +1852,7 @@
           ]
         }
       ],
-      "checkedAt": 1797412615523
+      "checkedAt": 1797471049216
     },
     "n51014fa77407": {
       "key": "n51014fa77407",
@@ -1829,7 +1870,7 @@
       "publishedAt": "2026-11-18T22:34:04+09:00",
       "url": "https://note.com/nero_notelover/n/n11f2834cc32f",
       "unresolved": [],
-      "checkedAt": 1796330381983
+      "checkedAt": 1797471050919
     },
     "na551d64b41ab": {
       "key": "na551d64b41ab",
@@ -1886,7 +1927,7 @@
           ]
         }
       ],
-      "checkedAt": 1797412622852
+      "checkedAt": 1797471051569
     },
     "ne99bc9a9df81": {
       "key": "ne99bc9a9df81",
@@ -1943,7 +1984,7 @@
           ]
         }
       ],
-      "checkedAt": 1797412623427
+      "checkedAt": 1797471052408
     },
     "ncb723bf4808c": {
       "key": "ncb723bf4808c",
@@ -2015,7 +2056,7 @@
       "publishedAt": "2026-11-04T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n7d0e4ca8bc70",
       "unresolved": [],
-      "checkedAt": 1796330387950
+      "checkedAt": 1797471057746
     },
     "n3bf669d15322": {
       "key": "n3bf669d15322",
@@ -2056,7 +2097,7 @@
     "n9ac31804edbf": {
       "key": "n9ac31804edbf",
       "title": "【参加受付】🌙月夜の広場│王子の共同運営マガジン",
-      "commentCount": 201,
+      "commentCount": 202,
       "publishedAt": "2026-11-01T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n9ac31804edbf",
       "unresolved": [
@@ -2219,9 +2260,29 @@
           "pendingBodies": [
             "参加希望です。はじめまして。Museで食費とカロリーを管理する実録記事を書いています。マガジンに参加させていただけないでしょうか。よろしくお願いします。"
           ]
+        },
+        {
+          "key": "nc7f4515488853",
+          "parentKey": "",
+          "authorUrlname": "rurusoradayo",
+          "authorName": "ルル｜公務員への転職データ帳",
+          "avatar": "https://assets.st-note.com/production/uploads/images/345200095/profile_b6477a021c76de8d8e6fd8fd14dc0075.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "参加希望します。公務員経験者採用の情報を発信しているルルです。よろしくお願いします。",
+          "publishedAt": "2026-12-16T19:02:47.451+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "nc7f4515488853",
+          "rootAuthorUrlname": "rurusoradayo",
+          "rootBody": "参加希望します。公務員経験者採用の情報を発信しているルルです。よろしくお願いします。",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "参加希望します。公務員経験者採用の情報を発信しているルルです。よろしくお願いします。"
+          ]
         }
       ],
-      "checkedAt": 1797412635792
+      "checkedAt": 1797471087589
     },
     "nd47eb46636f3": {
       "key": "nd47eb46636f3",
@@ -2230,7 +2291,7 @@
       "publishedAt": "2026-11-01T07:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/nd47eb46636f3",
       "unresolved": [],
-      "checkedAt": 1796330390399
+      "checkedAt": 1797471088285
     },
     "nfbf12cf1ecd6": {
       "key": "nfbf12cf1ecd6",
@@ -2275,7 +2336,7 @@
       "publishedAt": "2026-10-29T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n92ed11ea0560",
       "unresolved": [],
-      "checkedAt": 1796330394958
+      "checkedAt": 1797471093890
     },
     "n6daf17e1b9f2": {
       "key": "n6daf17e1b9f2",
@@ -2302,7 +2363,7 @@
       "publishedAt": "2026-10-28T10:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n24d789d1d832",
       "unresolved": [],
-      "checkedAt": 1796330398935
+      "checkedAt": 1797471098238
     },
     "nce0eaef2ecff": {
       "key": "nce0eaef2ecff",
@@ -2338,7 +2399,7 @@
       "publishedAt": "2026-10-25T08:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n204d9285366f",
       "unresolved": [],
-      "checkedAt": 1796330406653
+      "checkedAt": 1797471106706
     },
     "nd4818ee00393": {
       "key": "nd4818ee00393",
@@ -2374,7 +2435,7 @@
       "publishedAt": "2026-10-22T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/ndf701a30f804",
       "unresolved": [],
-      "checkedAt": 1796330411318
+      "checkedAt": 1797471111741
     },
     "n6614109484e6": {
       "key": "n6614109484e6",
@@ -2401,7 +2462,7 @@
       "publishedAt": "2026-10-19T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n76a630334117",
       "unresolved": [],
-      "checkedAt": 1796330419540
+      "checkedAt": 1797471120860
     },
     "n9c329a589955": {
       "key": "n9c329a589955",
@@ -2410,7 +2471,7 @@
       "publishedAt": "2026-10-18T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n9c329a589955",
       "unresolved": [],
-      "checkedAt": 1796330423148
+      "checkedAt": 1797471125428
     },
     "n045caddfdeb2": {
       "key": "n045caddfdeb2",
@@ -2503,7 +2564,7 @@
           ]
         }
       ],
-      "checkedAt": 1797412659371
+      "checkedAt": 1797471126795
     },
     "ncf8842e9aace": {
       "key": "ncf8842e9aace",
@@ -2580,7 +2641,7 @@
           ]
         }
       ],
-      "checkedAt": 1797412660239
+      "checkedAt": 1797471127685
     },
     "n2499a4347e8e": {
       "key": "n2499a4347e8e",
@@ -2589,7 +2650,7 @@
       "publishedAt": "2026-10-09T06:01:18+09:00",
       "url": "https://note.com/nero_notelover/n/n2499a4347e8e",
       "unresolved": [],
-      "checkedAt": 1796330428249
+      "checkedAt": 1797471131376
     },
     "nb0a5f55005a3": {
       "key": "nb0a5f55005a3",
@@ -2670,7 +2731,7 @@
       "publishedAt": "2026-10-02T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n970088c1a217",
       "unresolved": [],
-      "checkedAt": 1796330436553
+      "checkedAt": 1797471139103
     },
     "n2ad488027a7e": {
       "key": "n2ad488027a7e",
@@ -2679,7 +2740,7 @@
       "publishedAt": "2026-10-01T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n2ad488027a7e",
       "unresolved": [],
-      "checkedAt": 1796330442952
+      "checkedAt": 1797471146345
     },
     "n03732162963e": {
       "key": "n03732162963e",
@@ -2715,7 +2776,7 @@
       "publishedAt": "2026-09-28T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n7a4123fca48b",
       "unresolved": [],
-      "checkedAt": 1796330449061
+      "checkedAt": 1797471153045
     },
     "n524b070cb8d3": {
       "key": "n524b070cb8d3",
@@ -2823,7 +2884,7 @@
       "publishedAt": "2026-09-22T23:31:51+09:00",
       "url": "https://note.com/nero_notelover/n/nd0af429284a2",
       "unresolved": [],
-      "checkedAt": 1796330456931
+      "checkedAt": 1797471161047
     },
     "na1ca6b70c11a": {
       "key": "na1ca6b70c11a",
@@ -2913,7 +2974,7 @@
       "publishedAt": "2026-09-15T23:53:10+09:00",
       "url": "https://note.com/nero_notelover/n/neb1acdcd5049",
       "unresolved": [],
-      "checkedAt": 1796330463394
+      "checkedAt": 1797471167645
     },
     "nef253b031e87": {
       "key": "nef253b031e87",
@@ -2958,7 +3019,7 @@
       "publishedAt": "2026-09-10T18:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n5114f087128b",
       "unresolved": [],
-      "checkedAt": 1796330483063
+      "checkedAt": 1797471187582
     },
     "nc1a0aea867a9": {
       "key": "nc1a0aea867a9",
@@ -2985,7 +3046,7 @@
       "publishedAt": "2026-09-07T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n9d7208a2e4b4",
       "unresolved": [],
-      "checkedAt": 1796330487387
+      "checkedAt": 1797471192271
     },
     "ncdd074b7e8f9": {
       "key": "ncdd074b7e8f9",
@@ -3035,7 +3096,7 @@
           ]
         }
       ],
-      "checkedAt": 1797412703345
+      "checkedAt": 1797471192905
     },
     "n412a21c4ca4c": {
       "key": "n412a21c4ca4c",
@@ -3071,7 +3132,7 @@
       "publishedAt": "2026-09-03T21:11:58+09:00",
       "url": "https://note.com/nero_notelover/n/n064f88fd71b6",
       "unresolved": [],
-      "checkedAt": 1796330491553
+      "checkedAt": 1797471195941
     },
     "nfd342986dffa": {
       "key": "nfd342986dffa",
@@ -3080,7 +3141,7 @@
       "publishedAt": "2026-09-02T23:37:21+09:00",
       "url": "https://note.com/nero_notelover/n/nfd342986dffa",
       "unresolved": [],
-      "checkedAt": 1796330494561
+      "checkedAt": 1797471198673
     },
     "nc0c11512109c": {
       "key": "nc0c11512109c",
@@ -3119,7 +3180,7 @@
           ]
         }
       ],
-      "checkedAt": 1797412703883
+      "checkedAt": 1797471199225
     },
     "n97c10adc3c53": {
       "key": "n97c10adc3c53",
@@ -3128,7 +3189,7 @@
       "publishedAt": "2026-08-31T06:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n97c10adc3c53",
       "unresolved": [],
-      "checkedAt": 1796330495774
+      "checkedAt": 1797471200422
     },
     "n142c0051ee05": {
       "key": "n142c0051ee05",
@@ -3178,7 +3239,7 @@
           ]
         }
       ],
-      "checkedAt": 1797412704560
+      "checkedAt": 1797471201174
     },
     "nfaa8ad059650": {
       "key": "nfaa8ad059650",
@@ -3208,7 +3269,7 @@
           ]
         }
       ],
-      "checkedAt": 1797412705031
+      "checkedAt": 1797471201646
     },
     "n86b5496315de": {
       "key": "n86b5496315de",
@@ -3238,7 +3299,7 @@
           ]
         }
       ],
-      "checkedAt": 1797412705605
+      "checkedAt": 1797471202215
     },
     "ndd494d647290": {
       "key": "ndd494d647290",
@@ -3268,7 +3329,7 @@
           ]
         }
       ],
-      "checkedAt": 1797412706167
+      "checkedAt": 1797471202752
     },
     "nf3373cf3cf34": {
       "key": "nf3373cf3cf34",
@@ -3340,7 +3401,7 @@
       "publishedAt": "2026-08-25T05:16:32+09:00",
       "url": "https://note.com/nero_notelover/n/ne4843208abbe",
       "unresolved": [],
-      "checkedAt": 1796330504804
+      "checkedAt": 1797471210515
     }
   }
 }
