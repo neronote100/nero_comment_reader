@@ -1,11 +1,31 @@
 {
   "version": 1,
   "owner": "nero_notelover",
-  "updatedAt": "2026-12-19T23:18:45.844Z",
+  "updatedAt": "2026-12-20T23:47:04.730Z",
   "articleCount": 141,
-  "unresolvedCount": 111,
+  "unresolvedCount": 112,
   "failedArticles": 0,
   "items": [
+    {
+      "id": "n9ac31804edbf:nc8bcc28a03bfe",
+      "articleKey": "n9ac31804edbf",
+      "articleTitle": "【参加受付】🌙月夜の広場│王子の共同運営マガジン",
+      "articleUrl": "https://note.com/nero_notelover/n/n9ac31804edbf",
+      "articlePublishedAt": "2026-11-01T21:00:00+09:00",
+      "commentKey": "nc8bcc28a03bfe",
+      "rootKey": "nc8bcc28a03bfe",
+      "authorUrlname": "refinelifemiyu",
+      "authorName": "美結（Miyu）｜更年期を心地よく過ごす「セルフケアノート」",
+      "avatar": "https://assets.st-note.com/production/uploads/images/348511417/profile_ca217597dfcff212e6c35e53e5c94db8.png?fit=bounds&format=jpeg&quality=85&width=330",
+      "body": "はじめまして✨美結と申します。\n参加希望いたします。\nよろしくお願いいたします。",
+      "publishedAt": "2026-12-21T01:13:19.948+09:00",
+      "rootAuthorUrlname": "refinelifemiyu",
+      "rootBody": "はじめまして✨美結と申します。\n参加希望いたします。\nよろしくお願いいたします。",
+      "pendingCount": 1,
+      "pendingBodies": [
+        "はじめまして✨美結と申します。\n参加希望いたします。\nよろしくお願いいたします。"
+      ]
+    },
     {
       "id": "n9ac31804edbf:nc34436b10f0dd",
       "articleKey": "n9ac31804edbf",
@@ -2221,7 +2241,7 @@
       "rootKey": "nc63bc23f0013c",
       "authorUrlname": "gentle_gecko1078",
       "authorName": "丁寧な暮らし/生きやすさ探求家",
-      "avatar": "https://assets.st-note.com/production/uploads/images/352408525/profile_98955bc5898a300318cd54c312d308a0.png?fit=bounds&format=jpeg&quality=85&width=330",
+      "avatar": "https://assets.st-note.com/production/uploads/images/352467378/profile_86d26c428ee3ea713802461f38a28951.png?fit=bounds&format=jpeg&quality=85&width=330",
       "body": "メンシプに入って良かったー🙌\nこれはnote始めた人みんなに読ませてあげたいですね💞\n私もnote楽しみつつ、じわじわ頑張ります✨",
       "publishedAt": "2026-10-15T23:16:40.105+09:00",
       "rootAuthorUrlname": "gentle_gecko1078",
