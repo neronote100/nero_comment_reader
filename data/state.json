@@ -1,12 +1,12 @@
 {
   "version": 1,
   "owner": "nero_notelover",
-  "updatedAt": "2026-12-26T23:54:26.712Z",
+  "updatedAt": "2026-12-28T00:09:23.801Z",
   "articles": {
     "n476e61b1d1c0": {
       "key": "n476e61b1d1c0",
       "title": "🌙 王子の音楽祭｜新曲7曲とnoteデビューカレンダー",
-      "commentCount": 35,
+      "commentCount": 36,
       "publishedAt": "2026-12-13T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n476e61b1d1c0",
       "unresolved": [
@@ -35,7 +35,7 @@
           "parentKey": "",
           "authorUrlname": "hip_badger4262",
           "authorName": "ウタ｜楽しみながらnoteを続けよう✨",
-          "avatar": "https://assets.st-note.com/production/uploads/images/342983702/profile_6d7209b9a6ac97f41c9841192c5efbdb.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "avatar": "https://assets.st-note.com/production/uploads/images/356377750/profile_f5e0c94d901a292d2553088d04894d55.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
           "body": "万感の思いでスキを押したら\n笑顔のボスが出てきてなんか笑いました🤣\n\nまたね！",
           "publishedAt": "2026-12-13T21:07:39.303+09:00",
           "isRoot": true,
@@ -515,7 +515,7 @@
           "parentKey": "",
           "authorUrlname": "si_mbam4",
           "authorName": "イシザキ",
-          "avatar": "https://assets.st-note.com/production/uploads/images/343484024/profile_4f31985b3abc5c3bbbba81ce03dab6c3.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "avatar": "https://assets.st-note.com/production/uploads/images/356894508/profile_0afd45922bbb9cb5ea77478dd0e39bfb.png?fit=bounds&format=jpeg&quality=85&width=330",
           "body": "王子はやっぱり最後まで王子らしいですね。\n素敵な曲、素敵なアプリ…💓\n\nまた、お会いできることを楽しみにしてます♪",
           "publishedAt": "2026-12-14T07:55:13.153+09:00",
           "isRoot": true,
@@ -709,9 +709,29 @@
           "pendingBodies": [
             "こんばんわ🌙\nみんなが言う王子に会いたくて\n飛んできました🌱\n\nこちらの記事を読ませてもらい\n本当に愛し愛されていたクリエイターなのが手に取るようにわかります✨\nまた戻ってきたら\n今度は\nぜひ俺とも遊んでくださいね✨"
           ]
+        },
+        {
+          "key": "nc00086b840402",
+          "parentKey": "",
+          "authorUrlname": "crisp_chimp0823",
+          "authorName": "青井透子｜日常の過剰解釈屋",
+          "avatar": "https://assets.st-note.com/production/uploads/images/355827400/profile_8247dd738fce71b89660836d0123a8a4.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "body": "王子、デビューカレンダー楽しいです☺️\nまたお会いできる日を楽しみにしていますね✨",
+          "publishedAt": "2026-12-27T13:22:39.585+09:00",
+          "isRoot": true,
+          "replyCount": 0,
+          "creatorReplied": false,
+          "creatorLiked": false,
+          "rootKey": "nc00086b840402",
+          "rootAuthorUrlname": "crisp_chimp0823",
+          "rootBody": "王子、デビューカレンダー楽しいです☺️\nまたお会いできる日を楽しみにしていますね✨",
+          "pendingCount": 1,
+          "pendingBodies": [
+            "王子、デビューカレンダー楽しいです☺️\nまたお会いできる日を楽しみにしていますね✨"
+          ]
         }
       ],
-      "checkedAt": 1798329173055
+      "checkedAt": 1798416453735
     },
     "n0d3b9821ffc7": {
       "key": "n0d3b9821ffc7",
@@ -801,7 +821,7 @@
           ]
         }
       ],
-      "checkedAt": 1798329173841
+      "checkedAt": 1798416454455
     },
     "na05483f7254c": {
       "key": "na05483f7254c",
@@ -835,7 +855,7 @@
           "parentKey": "",
           "authorUrlname": "bold_slug9390",
           "authorName": "歌詠み音楽クリエイターUTAKO",
-          "avatar": "https://assets.st-note.com/production/uploads/images/349227299/profile_c5c44b37ca7221451666db0e3982964f.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
+          "avatar": "https://assets.st-note.com/production/uploads/images/356492048/profile_80e2985af12f4851d2d9ca1d18d2459c.jpeg?fit=bounds&format=jpeg&quality=85&width=330",
           "body": "わーい👏\n天下一武道会(｀Д´)ﾉ＝＝＝＝＝💥",
           "publishedAt": "2026-12-06T00:18:28.049+09:00",
           "isRoot": false,
@@ -893,7 +913,7 @@
           ]
         }
       ],
-      "checkedAt": 1798329174428
+      "checkedAt": 1798416455149
     },
     "n01702702b270": {
       "key": "n01702702b270",
@@ -923,7 +943,7 @@
           ]
         }
       ],
-      "checkedAt": 1798329174929
+      "checkedAt": 1798416455689
     },
     "n69f4e54185db": {
       "key": "n69f4e54185db",
@@ -1002,7 +1022,7 @@
           ]
         }
       ],
-      "checkedAt": 1798329175325
+      "checkedAt": 1798416456166
     },
     "nc31b108151a4": {
       "key": "nc31b108151a4",
@@ -1252,7 +1272,7 @@
           ]
         }
       ],
-      "checkedAt": 1798329176176
+      "checkedAt": 1798416457098
     },
     "necf4c6231c07": {
       "key": "necf4c6231c07",
@@ -1322,7 +1342,7 @@
           ]
         }
       ],
-      "checkedAt": 1798329177206
+      "checkedAt": 1798416458286
     },
     "n5b3d3b017a43": {
       "key": "n5b3d3b017a43",
@@ -1356,7 +1376,7 @@
           "parentKey": "",
           "authorUrlname": "akari_seaart",
           "authorName": "赤髪のあかり✨️楽しいnote収益化🐟相互フォロー中",
-          "avatar": "https://assets.st-note.com/production/uploads/images/272278243/profile_5a1693fbb3c5adf9900e0754bff99c5f.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "avatar": "https://assets.st-note.com/production/uploads/images/356848051/profile_4221e92de468ee0f1b80f9d625f471d2.png?fit=bounds&format=jpeg&quality=85&width=330",
           "body": "(･ω･ = ･ω･)\nまさか王子にも書いてもらえるなんて(* ॑꒳ ॑*  )⋆*\nありがとう(  ˶'꒳'˵ )ケーキ食べてました🎂\n\nひとり寂しく🥺︎過ごすかと思いきやみんな記事書いてくれて(´；ω；｀)\n\nいつもありがとね！私は最近は低浮上だけど、やれるところで応援するよ|ω･)ﾁﾗｯ\n\n毎日楽しいのもみんなが居てくれるからいつもありがとう(* ᴗ͈ˬᴗ͈)”\nこれからもよろしくね(σ•̀ᴗ•́)σ",
           "publishedAt": "2026-11-30T21:15:03.158+09:00",
           "isRoot": true,
@@ -1574,7 +1594,7 @@
           ]
         }
       ],
-      "checkedAt": 1798329177813
+      "checkedAt": 1798416459017
     },
     "n2c8766a2444c": {
       "key": "n2c8766a2444c",
@@ -1624,7 +1644,7 @@
           ]
         }
       ],
-      "checkedAt": 1798329178674
+      "checkedAt": 1798416459928
     },
     "nc958326f02af": {
       "key": "nc958326f02af",
@@ -1695,7 +1715,7 @@
           ]
         }
       ],
-      "checkedAt": 1798329179579
+      "checkedAt": 1798416460779
     },
     "n49de957ab0eb": {
       "key": "n49de957ab0eb",
@@ -1769,7 +1789,7 @@
           "parentKey": "",
           "authorUrlname": "lithe_murre6431",
           "authorName": "失敗しない旅行術／花乃（かの）",
-          "avatar": "https://assets.st-note.com/production/uploads/images/317861674/profile_67ba7d10290057d5b1705eafaf8a339a.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "avatar": "https://assets.st-note.com/production/uploads/images/356436849/profile_693587af60bbb550dcfb76ea3a27f823.png?fit=bounds&format=jpeg&quality=85&width=330",
           "body": "素敵🥰",
           "publishedAt": "2026-11-28T20:59:32.065+09:00",
           "isRoot": false,
@@ -1785,7 +1805,7 @@
           ]
         }
       ],
-      "checkedAt": 1798329181519
+      "checkedAt": 1798416462986
     },
     "n75e933c80ef1": {
       "key": "n75e933c80ef1",
@@ -1835,7 +1855,7 @@
           ]
         }
       ],
-      "checkedAt": 1798329182340
+      "checkedAt": 1798416463907
     },
     "n36cd6f5a5428": {
       "key": "n36cd6f5a5428",
@@ -1844,7 +1864,7 @@
       "publishedAt": "2026-11-25T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n36cd6f5a5428",
       "unresolved": [],
-      "checkedAt": 1797239085626
+      "checkedAt": 1798416471807
     },
     "n3f50d6efe681": {
       "key": "n3f50d6efe681",
@@ -1874,7 +1894,7 @@
           ]
         }
       ],
-      "checkedAt": 1798329182869
+      "checkedAt": 1798416472393
     },
     "nb102e84f518c": {
       "key": "nb102e84f518c",
@@ -1888,7 +1908,7 @@
           "parentKey": "",
           "authorUrlname": "hono9556",
           "authorName": "Hono｜実験室のマラカスネキ🪇｜3500人までフォロバ",
-          "avatar": "https://assets.st-note.com/production/uploads/images/340311900/profile_7c454df9bd4a1d230afaf96b5445b225.png?fit=bounds&format=jpeg&quality=85&width=330",
+          "avatar": "https://assets.st-note.com/production/uploads/images/356560036/profile_b6ea4091273418561fddc836e57a0301.png?fit=bounds&format=jpeg&quality=85&width=330",
           "body": "王子が出てくる夢、いつもギリ悪夢なんですよね🤣\n今朝ははじめて頭痛じゃないのに夢に王子が出てきました😏\n\n「王子日本語喋れな～い💛」って言って通訳さんと英語でマシンガントークしてる夢でした。……何の暗示ですか？？？？？🤣🤣\n\nさておき、めっちゃ盛り上がってますね！皆さんの記事読みに行くの楽しいです🤭🪇",
           "publishedAt": "2026-11-25T21:21:38.650+09:00",
           "isRoot": true,
@@ -1904,7 +1924,7 @@
           ]
         }
       ],
-      "checkedAt": 1798329183388
+      "checkedAt": 1798416472953
     },
     "n39c1ee7cf1a4": {
       "key": "n39c1ee7cf1a4",
@@ -1952,7 +1972,7 @@
           ]
         }
       ],
-      "checkedAt": 1798329188810
+      "checkedAt": 1798416473490
     },
     "n51014fa77407": {
       "key": "n51014fa77407",
@@ -1979,7 +1999,7 @@
       "publishedAt": "2026-11-18T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/na551d64b41ab",
       "unresolved": [],
-      "checkedAt": 1797239093172
+      "checkedAt": 1798416481168
     },
     "n8c649c95cf33": {
       "key": "n8c649c95cf33",
@@ -2027,7 +2047,7 @@
           ]
         }
       ],
-      "checkedAt": 1798329196195
+      "checkedAt": 1798416481788
     },
     "ne99bc9a9df81": {
       "key": "ne99bc9a9df81",
@@ -2084,7 +2104,7 @@
           ]
         }
       ],
-      "checkedAt": 1798329200110
+      "checkedAt": 1798416482331
     },
     "ncb723bf4808c": {
       "key": "ncb723bf4808c",
@@ -2111,7 +2131,7 @@
       "publishedAt": "2026-11-08T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/nc4d3fb9cfec3",
       "unresolved": [],
-      "checkedAt": 1797239098365
+      "checkedAt": 1798416487110
     },
     "n230e1cf05131": {
       "key": "n230e1cf05131",
@@ -2120,7 +2140,7 @@
       "publishedAt": "2026-11-07T07:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n230e1cf05131",
       "unresolved": [],
-      "checkedAt": 1797239100338
+      "checkedAt": 1798416489510
     },
     "n1dfcf3c18d24": {
       "key": "n1dfcf3c18d24",
@@ -2192,7 +2212,7 @@
       "publishedAt": "2026-11-02T07:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n7dafe723e128",
       "unresolved": [],
-      "checkedAt": 1797239101660
+      "checkedAt": 1798416491122
     },
     "n9ac31804edbf": {
       "key": "n9ac31804edbf",
@@ -2262,7 +2282,7 @@
           ]
         }
       ],
-      "checkedAt": 1798329208780
+      "checkedAt": 1798416493748
     },
     "nd47eb46636f3": {
       "key": "nd47eb46636f3",
@@ -2307,7 +2327,7 @@
       "publishedAt": "2026-10-30T07:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/na49c548a0363",
       "unresolved": [],
-      "checkedAt": 1797239105008
+      "checkedAt": 1798416495088
     },
     "n92ed11ea0560": {
       "key": "n92ed11ea0560",
@@ -2325,7 +2345,7 @@
       "publishedAt": "2026-10-29T12:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n6daf17e1b9f2",
       "unresolved": [],
-      "checkedAt": 1797239107924
+      "checkedAt": 1798416498027
     },
     "n8efd25ad865b": {
       "key": "n8efd25ad865b",
@@ -2478,7 +2498,7 @@
       "publishedAt": "2026-10-16T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/ncb2e8df1ba60",
       "unresolved": [],
-      "checkedAt": 1797239113364
+      "checkedAt": 1798416505519
     },
     "n034e02d1ebe4": {
       "key": "n034e02d1ebe4",
@@ -2544,7 +2564,7 @@
           ]
         }
       ],
-      "checkedAt": 1798329236507
+      "checkedAt": 1798416506446
     },
     "ncf8842e9aace": {
       "key": "ncf8842e9aace",
@@ -2553,7 +2573,7 @@
       "publishedAt": "2026-10-11T04:44:15+09:00",
       "url": "https://note.com/nero_notelover/n/ncf8842e9aace",
       "unresolved": [],
-      "checkedAt": 1797239115942
+      "checkedAt": 1798416507965
     },
     "nb47d463637ca": {
       "key": "nb47d463637ca",
@@ -2562,7 +2582,7 @@
       "publishedAt": "2026-10-10T19:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/nb47d463637ca",
       "unresolved": [],
-      "checkedAt": 1797239124922
+      "checkedAt": 1798416517799
     },
     "nbf6803ffad71": {
       "key": "nbf6803ffad71",
@@ -2571,7 +2591,7 @@
       "publishedAt": "2026-10-10T09:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/nbf6803ffad71",
       "unresolved": [],
-      "checkedAt": 1797239125993
+      "checkedAt": 1798416519459
     },
     "n0bac383f3a06": {
       "key": "n0bac383f3a06",
@@ -2621,7 +2641,7 @@
           ]
         }
       ],
-      "checkedAt": 1798329237433
+      "checkedAt": 1798416520319
     },
     "n2499a4347e8e": {
       "key": "n2499a4347e8e",
@@ -2693,7 +2713,7 @@
       "publishedAt": "2026-10-04T23:46:57+09:00",
       "url": "https://note.com/nero_notelover/n/nfec34a269814",
       "unresolved": [],
-      "checkedAt": 1797239130063
+      "checkedAt": 1798416524533
     },
     "n9722ffc26755": {
       "key": "n9722ffc26755",
@@ -2828,7 +2848,7 @@
       "publishedAt": "2026-09-25T21:25:52+09:00",
       "url": "https://note.com/nero_notelover/n/ne0cdbe05dcdd",
       "unresolved": [],
-      "checkedAt": 1797239137516
+      "checkedAt": 1798416532987
     },
     "nf2feff344e02": {
       "key": "nf2feff344e02",
@@ -2882,7 +2902,7 @@
       "publishedAt": "2026-09-20T23:11:26+09:00",
       "url": "https://note.com/nero_notelover/n/n5b494509c23e",
       "unresolved": [],
-      "checkedAt": 1797239143652
+      "checkedAt": 1798416538918
     },
     "n559f720708b8": {
       "key": "n559f720708b8",
@@ -2936,7 +2956,7 @@
       "publishedAt": "2026-09-16T23:20:38+09:00",
       "url": "https://note.com/nero_notelover/n/n77c012b59807",
       "unresolved": [],
-      "checkedAt": 1797239144692
+      "checkedAt": 1798416540197
     },
     "n3f3d1a8de329": {
       "key": "n3f3d1a8de329",
@@ -2972,7 +2992,7 @@
       "publishedAt": "2026-09-13T23:59:18+09:00",
       "url": "https://note.com/nero_notelover/n/nd418c58dd805",
       "unresolved": [],
-      "checkedAt": 1797239153065
+      "checkedAt": 1798416548271
     },
     "n18f5eee9aeed": {
       "key": "n18f5eee9aeed",
@@ -2990,7 +3010,7 @@
       "publishedAt": "2026-09-11T21:00:00+09:00",
       "url": "https://note.com/nero_notelover/n/n4e8b02c1e1ef",
       "unresolved": [],
-      "checkedAt": 1797239159926
+      "checkedAt": 1798416556242
     },
     "n5114f087128b": {
       "key": "n5114f087128b",
@@ -3076,7 +3096,7 @@
           ]
         }
       ],
-      "checkedAt": 1798329257630
+      "checkedAt": 1798416556832
     },
     "n412a21c4ca4c": {
       "key": "n412a21c4ca4c",
@@ -3103,7 +3123,7 @@
       "publishedAt": "2026-09-04T19:52:27+09:00",
       "url": "https://note.com/nero_notelover/n/nf4830fe23412",
       "unresolved": [],
-      "checkedAt": 1797239164448
+      "checkedAt": 1798416560916
     },
     "n064f88fd71b6": {
       "key": "n064f88fd71b6",
@@ -3160,7 +3180,7 @@
           ]
         }
       ],
-      "checkedAt": 1798329258170
+      "checkedAt": 1798416561470
     },
     "n97c10adc3c53": {
       "key": "n97c10adc3c53",
@@ -3219,7 +3239,7 @@
           ]
         }
       ],
-      "checkedAt": 1798329258750
+      "checkedAt": 1798416562098
     },
     "nfaa8ad059650": {
       "key": "nfaa8ad059650",
@@ -3249,7 +3269,7 @@
           ]
         }
       ],
-      "checkedAt": 1798329259149
+      "checkedAt": 1798416562550
     },
     "n86b5496315de": {
       "key": "n86b5496315de",
@@ -3279,7 +3299,7 @@
           ]
         }
       ],
-      "checkedAt": 1798329259651
+      "checkedAt": 1798416563100
     },
     "ndd494d647290": {
       "key": "ndd494d647290",
@@ -3309,7 +3329,7 @@
           ]
         }
       ],
-      "checkedAt": 1798329260146
+      "checkedAt": 1798416563620
     },
     "nf3373cf3cf34": {
       "key": "nf3373cf3cf34",
